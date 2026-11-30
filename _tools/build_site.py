@@ -13,7 +13,7 @@ import datetime, html, json, os, re, shutil, subprocess, sys, urllib.parse, zipf
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, '_site')
 SITE_URL = 'https://handelphysics.com/'
-SKIP = {'.git', '.github', '_site', '_tools', '_templates', 'data', '.gitignore', 'README.md', '.DS_Store'}
+SKIP = {'.git', '.github', '_site', '_tools', '_templates', 'data', '.gitignore', 'README.md', 'CLAUDE.md', '.DS_Store'}
 GENERATED = {'index.html', 'papers.html', 'sitemap.xml', 'js/search-index.json'}
 STATIC_PAGES = ['search.html', 'QuantumBib.html', 'cv.htm', 'research.htm', 'synopsis.htm', 'handelp.html']
 os.chdir(ROOT)

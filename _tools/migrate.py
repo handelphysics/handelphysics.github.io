@@ -7,6 +7,9 @@ import html, json, os, re, sys, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
+if os.path.exists('data/papers.json') and '--i-really-mean-it' not in sys.argv:
+    sys.exit('STOP: data/papers.json already exists. This one-time migration would overwrite every change made\n'
+             'in the website editor since. Edit data/*.json directly instead.')
 MASTER = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/Desktop/Personal/PapiPapers/IntegralList-PFH.txt')
 TOPIC_PAGES = ['quantum-1f-noise', 'gan-devices', 'atmospheric-physics', 'sensors', 'oscillators',
                'nanotechnology', 'astrophysics-cosmology']

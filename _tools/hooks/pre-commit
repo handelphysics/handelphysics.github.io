@@ -1,0 +1,10 @@
+#!/bin/sh
+# Refuse to commit on a branch that is behind GitHub, so website-editor saves are never worked over.
+branch=$(git symbolic-ref --short HEAD 2>/dev/null) || exit 0
+git fetch -q origin "$branch" 2>/dev/null || { echo "pre-commit: could not reach GitHub to check for editor changes; commit anyway? (use --no-verify)"; exit 1; }
+behind=$(git rev-list --count "HEAD..origin/$branch" 2>/dev/null || echo 0)
+if [ "$behind" -gt 0 ]; then
+  echo "pre-commit: GitHub has $behind newer commit(s) on $branch (probably saved in the website editor)."
+  echo "            Run:  git pull --rebase   then commit again."
+  exit 1
+fi
