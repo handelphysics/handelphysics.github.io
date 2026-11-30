@@ -196,6 +196,7 @@ function saveErr(e) {
 var watchTimer;
 function watchDeploy(sha) {
   clearInterval(watchTimer);
+  if (BRANCH !== 'main') { toast('✓ Saved to test branch "' + BRANCH + '" (the live website is not changed).', 'ok', 8000); return; }
   var started = Date.now();
   toast('✓ Saved. The website will update in about 2 minutes…', 'ok', 0);
   watchTimer = setInterval(function () {
