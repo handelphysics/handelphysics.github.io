@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Edit Website</title>
+<style>
+:root{--ink:#1f2933;--muted:#5f6b76;--line:#d9dee3;--bg:#f5f7f9;--card:#fff;--accent:#2c3e50;--go:#1e7b34;--warn:#b42318;--hi:#fff3cd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+header{background:var(--accent);color:#fff;padding:14px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+header h1{font-size:20px;margin:0;flex:1;min-width:200px}
+header a{color:#fff}
+nav.tabs{display:flex;gap:6px;flex-wrap:wrap}
+nav.tabs button{font:inherit;font-size:17px;padding:8px 16px;border:0;border-radius:8px;background:rgba(255,255,255,.15);color:#fff;cursor:pointer}
+nav.tabs button.on{background:#fff;color:var(--accent);font-weight:600}
+main{max-width:1000px;margin:0 auto;padding:20px 16px 120px}
+button,.btn{font:inherit;font-size:17px;padding:9px 16px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+button.primary{background:var(--go);border-color:var(--go);color:#fff;font-weight:600}
+button.danger{color:var(--warn);border-color:#f0c4c0}
+button:disabled{opacity:.5;cursor:default}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+input[type=text],input[type=number],input[type=search],textarea{font:inherit;width:100%;padding:9px 11px;border:1px solid #b9c2cb;border-radius:8px;background:#fff;color:var(--ink)}
+textarea{min-height:140px;resize:vertical}
+label.f{display:block;font-weight:600;margin:14px 0 4px}
+.hint{color:var(--muted);font-size:15px;font-weight:400}
+.plist .p{display:grid;grid-template-columns:4.5rem 1fr auto;gap:10px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--line)}
+.plist .p .t{font-weight:600}
+.plist .p .s{color:var(--muted);font-size:15px}
+.chip{display:inline-block;font-size:13px;background:#e8eef4;border-radius:99px;padding:1px 9px;margin:2px 4px 0 0}
+.chip.warn{background:#fde8e6;color:var(--warn)}
+.drop{border:2px dashed #9aa7b3;border-radius:12px;padding:22px;text-align:center;color:var(--muted);cursor:pointer;background:#fafbfc}
+.drop.over{border-color:var(--go);background:#eefaf0}
+.file{display:flex;gap:8px;align-items:center;margin:6px 0}
+.file input{max-width:12rem}
+.file .path{flex:1;font-size:14px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.checks label{display:inline-flex;gap:6px;align-items:center;margin:4px 18px 4px 0;font-weight:400}
+.checks input{width:20px;height:20px}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#1f2933;color:#fff;padding:12px 18px;border-radius:10px;max-width:calc(100vw - 32px);box-shadow:0 6px 24px rgba(0,0,0,.25);display:none;z-index:20}
+#toast.ok{background:var(--go)} #toast.err{background:var(--warn)}
+.bar{position:sticky;bottom:0;background:var(--bg);padding:12px 0;border-top:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.muted{color:var(--muted)}
+.change{display:flex;gap:12px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--line)}
+.change .m{flex:1}
+.center{text-align:center;padding:40px 10px}
+details summary{cursor:pointer;color:var(--muted);margin-top:14px}
+@media (max-width:640px){.plist .p{grid-template-columns:3.5rem 1fr}.plist .p .b{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header>
+  <h1>✏️ Edit handelphysics.com</h1>
+  <nav class="tabs" id="tabs" hidden>
+    <button data-tab="papers" class="on">Papers</button>
+    <button data-tab="sections">Sections</button>
+    <button data-tab="history">Recent changes</button>
+  </nav>
+  <span id="testmode" hidden style="background:#e8590c;padding:4px 10px;border-radius:6px;font-size:15px"></span>
+  <a href="../" id="viewsite">View website →</a>
+</header>
+<main id="app"><div class="center muted">Loading…</div></main>
+<div id="toast"></div>
+
+<script>
+(function () {
+'use strict';
+var OWNER = 'handelphysics', REPO = 'handelphysics.github.io';
+/* ?branch=NAME edits a test branch instead of the live site (branches other than main are never published) */
+var BRANCH = (new URLSearchParams(location.search).get('branch') || 'main').replace(/[^\w.\-\/]/g, '');
+var API = 'https://api.github.com/repos/' + OWNER + '/' + REPO;
+var TOKEN_KEY = 'hp-editor-token';
+var PAPERS = 'data/papers.json', SITE = 'data/site.json';
+var $app = document.getElementById('app');
+
+function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
+
+/* ---------- one-time setup from the link ---------- */
+var m = location.hash.match(/[#&]k=([^&]+)/);
+if (m) {
+  store(TOKEN_KEY, decodeURIComponent(m[1]));
+  history.replaceState(null, '', location.pathname + location.search);
+  sessionStorage.setItem('hp-welcome', '1');
+}
+var token = store(TOKEN_KEY);
+
+/* ---------- helpers ---------- */
+function el(tag, attrs, kids) {
+  var e = document.createElement(tag);
+  if (attrs) Object.keys(attrs).forEach(function (k) {
+    if (k === 'text') e.textContent = attrs[k];
+    else if (k === 'html') e.innerHTML = attrs[k];
+    else if (k.slice(0, 2) === 'on') e.addEventListener(k.slice(2), attrs[k]);
+    else if (attrs[k] === true) e.setAttribute(k, '');
+    else if (attrs[k] !== false && attrs[k] != null) e.setAttribute(k, attrs[k]);
+  });
+  (kids || []).forEach(function (c) { if (c != null) e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+  return e;
+}
+var toastT;
+function toast(msg, kind, ms) {
+  var t = document.getElementById('toast');
+  t.textContent = msg; t.className = kind || ''; t.style.display = 'block';
+  clearTimeout(toastT); if (ms !== 0) toastT = setTimeout(function () { t.style.display = 'none'; }, ms || 4000);
+}
+function clone(o) { return JSON.parse(JSON.stringify(o)); }
+function same(a, b) { return JSON.stringify(a) === JSON.stringify(b); }
+function numKey(n) { var m = /^(\d+)(.*)$/.exec(n); return m ? [+m[1], m[2]] : [1e9, n]; }
+function byNum(a, b) { var x = numKey(a.n), y = numKey(b.n); return x[0] - y[0] || (x[1] < y[1] ? -1 : x[1] > y[1] ? 1 : 0); }
+function b64utf8(s) { return btoa(unescape(encodeURIComponent(s))); }
+function utf8b64(b) { return decodeURIComponent(escape(atob(b.replace(/\s/g, '')))); }
+function fmtDate(s) { var d = new Date(s); return d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) + ', ' + d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' }); }
+function slugify(s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'section'; }
+
+/* ---------- GitHub API ---------- */
+var expiry = null;
+function gh(path, opts) {
+  opts = opts || {};
+  var h = { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
+  if (opts.body) h['Content-Type'] = 'application/json';
+  return fetch(path.indexOf('http') === 0 ? path : API + path, { method: opts.method || 'GET', headers: h, body: opts.body ? JSON.stringify(opts.body) : undefined, cache: 'no-store' })
+    .then(function (r) {
+      var ex = r.headers.get('github-authentication-token-expiration'); if (ex) expiry = ex;
+      if (r.status === 401) { throw new Error('AUTH'); }
+      if (!r.ok) return r.text().then(function (t) { var e = new Error('GitHub said: ' + r.status + ' ' + t.slice(0, 200)); e.status = r.status; throw e; });
+      return r.status === 204 ? null : r.json();
+    });
+}
+function readFileAt(path, ref) {
+  return gh('/contents/' + path + '?ref=' + ref).then(function (j) { return { sha: j.sha, text: utf8b64(j.content) }; });
+}
+
+/* ---------- state ---------- */
+var S = { base: null, papers: [], site: null, shas: {} };
+function load() {
+  return gh('/git/ref/heads/' + BRANCH).then(function (ref) {
+    var head = ref.object.sha;
+    return Promise.all([readFileAt(PAPERS, head), readFileAt(SITE, head)]).then(function (r) {
+      S.base = head; S.shas[PAPERS] = r[0].sha; S.shas[SITE] = r[1].sha;
+      S.papers = JSON.parse(r[0].text); S.site = JSON.parse(r[1].text);
+    });
+  });
+}
+
+/* Save: one commit containing the changed JSON files (+ uploaded files). */
+function commit(message, newPapers, newSite, uploads) {
+  uploads = uploads || [];
+  var parent, parentTree;
+  return gh('/git/ref/heads/' + BRANCH).then(function (ref) {
+    parent = ref.object.sha;
+    if (parent === S.base) return;
+    // Someone saved since we loaded: only OK if our data files are unchanged.
+    return Promise.all([gh('/contents/' + PAPERS + '?ref=' + parent), gh('/contents/' + SITE + '?ref=' + parent)]).then(function (r) {
+      if (r[0].sha !== S.shas[PAPERS] || r[1].sha !== S.shas[SITE]) {
+        var e = new Error('CONFLICT'); throw e;
+      }
+    });
+  }).then(function () {
+    return gh('/git/commits/' + parent);
+  }).then(function (c) {
+    parentTree = c.tree.sha;
+    var blobs = [];
+    if (newPapers) blobs.push({ path: PAPERS, text: JSON.stringify(newPapers, null, 1) + '\n' });
+    if (newSite) blobs.push({ path: SITE, text: JSON.stringify(newSite, null, 1) + '\n' });
+    return Promise.all(blobs.map(function (b) {
+      return gh('/git/blobs', { method: 'POST', body: { content: b64utf8(b.text), encoding: 'base64' } }).then(function (r) { return { path: b.path, sha: r.sha }; });
+    }).concat(uploads.map(function (u) {
+      return gh('/git/blobs', { method: 'POST', body: { content: u.b64, encoding: 'base64' } }).then(function (r) { return { path: u.path, sha: r.sha }; });
+    })));
+  }).then(function (entries) {
+    return gh('/git/trees', { method: 'POST', body: { base_tree: parentTree, tree: entries.map(function (e) { return { path: e.path, mode: '100644', type: 'blob', sha: e.sha }; }) } });
+  }).then(function (tree) {
+    return gh('/git/commits', { method: 'POST', body: { message: message + '\n\nSaved with the website editor.', tree: tree.sha, parents: [parent] } });
+  }).then(function (c) {
+    return gh('/git/refs/heads/' + BRANCH, { method: 'PATCH', body: { sha: c.sha, force: false } }).then(function () { return c.sha; });
+  }).then(function (sha) {
+    S.base = sha;
+    if (newPapers) S.papers = newPapers;
+    if (newSite) S.site = newSite;
+    return Promise.all([gh('/contents/' + PAPERS + '?ref=' + sha), gh('/contents/' + SITE + '?ref=' + sha)]).then(function (r) {
+      S.shas[PAPERS] = r[0].sha; S.shas[SITE] = r[1].sha; watchDeploy(sha); return sha;
+    });
+  });
+}
+function saveErr(e) {
+  if (e.message === 'CONFLICT') {
+    alert('Someone else changed the website while you were editing.\n\nThe page will now reload with the newest version. Please make your change again.');
+    return boot();
+  }
+  if (e.message === 'AUTH') return needLink('Your editing access has expired or was turned off.');
+  toast('Could not save. Please try again in a minute. (' + e.message + ')', 'err', 9000);
+}
+
+/* After saving, wait until the live site shows the new version. */
+var watchTimer;
+function watchDeploy(sha) {
+  clearInterval(watchTimer);
+  var started = Date.now();
+  toast('✓ Saved. The website will update in about 2 minutes…', 'ok', 0);
+  watchTimer = setInterval(function () {
+    fetch('../build.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (b) {
+      if (b.commit === sha) { clearInterval(watchTimer); toast('✓ Your change is now live on handelphysics.com', 'ok', 8000); }
+      else if (Date.now() - started > 10 * 60 * 1000) { clearInterval(watchTimer); toast('Saved. The website is taking longer than usual to update. It will catch up on its own.', '', 10000); }
+    }).catch(function () {});
+  }, 15000);
+}
+
+/* ---------- screens ---------- */
+function needLink(why) {
+  document.getElementById('tabs').hidden = true;
+  $app.innerHTML = '';
+  $app.appendChild(el('div', { class: 'card center' }, [
+    el('h2', { text: why || 'This browser is not set up for editing yet.' }),
+    el('p', { class: 'muted', text: 'Please ask Julie for a new editing link, then click it once on this computer.' })
+  ]));
+}
+
+var tab = 'papers';
+function setTab(t) {
+  tab = t;
+  document.querySelectorAll('#tabs button').forEach(function (b) { b.classList.toggle('on', b.dataset.tab === t); });
+  render();
+}
+document.getElementById('tabs').addEventListener('click', function (e) { if (e.target.dataset.tab) { history.replaceState(null, '', location.pathname + location.search); setTab(e.target.dataset.tab); } });
+
+function render() {
+  $app.innerHTML = '';
+  if (sessionStorage.getItem('hp-welcome')) {
+    sessionStorage.removeItem('hp-welcome');
+    $app.appendChild(el('div', { class: 'card', style: 'background:#eefaf0;border-color:#b7e3c0' }, [
+      el('h2', { text: "You're all set ✓", style: 'margin:0 0 6px' }),
+      el('p', { style: 'margin:0', text: 'From now on, whenever you visit handelphysics.com on this computer, you will see an orange "✏️ Edit site" button. Nobody else sees it.' })
+    ]));
+  }
+  if (expiry) {
+    var days = (new Date(expiry) - Date.now()) / 864e5;
+    if (days < 14) $app.appendChild(el('div', { class: 'card', style: 'background:#fff7e6' }, [el('strong', { text: 'Your editing access ends in ' + Math.max(0, Math.round(days)) + ' days. ' }), 'Please ask Julie for a new editing link.']));
+  }
+  if (tab === 'papers') renderPapers();
+  else if (tab === 'sections') renderSections();
+  else renderHistory();
+}
+
+/* ----- Papers list ----- */
+var query = '', showRemoved = false;
+function areaTitle(slug) { var a = S.site.areas.filter(function (x) { return x.slug === slug; })[0]; return a ? (a.card_title || a.title) : slug; }
+function renderPapers() {
+  var top = el('div', { class: 'row' }, [
+    el('button', { class: 'primary', text: '➕ Add a paper', onclick: function () { editPaper(null); } }),
+    el('input', { type: 'search', placeholder: 'Find a paper by number, title or word…', value: query, style: 'flex:1;min-width:220px',
+      oninput: function (e) { query = e.target.value; drawList(); } })
+  ]);
+  var list = el('div', { class: 'plist card' });
+  var removedToggle = el('label', { class: 'muted', style: 'display:block;margin-top:8px' }, [
+    el('input', { type: 'checkbox', checked: showRemoved, onchange: function (e) { showRemoved = e.target.checked; drawList(); } }), ' Show removed papers'
+  ]);
+  $app.appendChild(top); $app.appendChild(removedToggle); $app.appendChild(list);
+  function drawList() {
+    list.innerHTML = '';
+    var q = query.trim().toLowerCase();
+    var rows = S.papers.filter(function (p) {
+      if (!!p.hidden !== showRemoved) return false;
+      if (!q) return true;
+      return ('#' + p.n + ' ' + p.title + ' ' + (p.authors || []).join(' ') + ' ' + (p.year || '') + ' ' + (p.summary || '')).toLowerCase().indexOf(q) >= 0;
+    }).sort(byNum);
+    if (!rows.length) list.appendChild(el('p', { class: 'muted', text: showRemoved ? 'No removed papers.' : 'No papers match.' }));
+    rows.forEach(function (p) {
+      var chips = (p.topics || []).map(function (t) { return el('span', { class: 'chip', text: areaTitle(t) }); });
+      if (!p.files || !p.files.length) chips.push(el('span', { class: 'chip warn', text: 'no file' }));
+      if (!p.summary) chips.push(el('span', { class: 'chip warn', text: 'no summary' }));
+      var btns = p.hidden
+        ? [el('button', { text: 'Put back', onclick: function () { setHidden(p, false); } })]
+        : [el('button', { text: 'Edit', onclick: function () { editPaper(p); } }),
+           el('button', { class: 'danger', text: 'Remove', onclick: function () { setHidden(p, true); } })];
+      list.appendChild(el('div', { class: 'p' }, [
+        el('div', { class: 't', text: '#' + p.n }),
+        el('div', null, [el('div', { class: 't', text: p.title }), el('div', { class: 's' }, [(p.year ? p.year + ' · ' : '') + (p.authors || []).join(', ')]), el('div', null, chips)]),
+        el('div', { class: 'row b' }, btns)
+      ]));
+    });
+  }
+  drawList();
+}
+function setHidden(p, hide) {
+  if (hide && !confirm('Remove paper #' + p.n + ' "' + p.title + '" from the website?\n\n(You can put it back later under "Show removed papers" or with Undo.)')) return;
+  var np = clone(S.papers); np.forEach(function (x) { if (x.n === p.n) x.hidden = hide; });
+  commit((hide ? 'Remove' : 'Put back') + ' paper #' + p.n + ': ' + p.title, np, null).then(render, saveErr);
+}
+
+/* ----- Paper form ----- */
+var FIELD_NAMES = { n: 'number', title: 'title', year: 'year', authors: 'authors', venue: 'journal', doi: 'DOI', url: 'link', summary: 'summary', files: 'files', topics: 'sections', highlight: 'highlight', archive: 'All Publications' };
+function editPaper(p) {
+  var isNew = !p;
+  var maxN = S.papers.reduce(function (m, x) { var k = numKey(x.n)[0]; return k < 1e9 && k > m ? k : m; }, 0);
+  var d = p ? clone(p) : { n: String(maxN + 1), folder: '', title: '', year: new Date().getFullYear(), authors: ['P.H. Handel'], venue: '', doi: '', url: '', url_label: '', summary: '', files: [], topics: [], highlight: false, archive: true, hidden: false };
+  var uploads = [];
+  $app.innerHTML = '';
+  history.replaceState(null, '', location.pathname + location.search + (p ? '#paper=' + encodeURIComponent(p.n) : ''));
+  var f = {};
+  function field(key, label, hint, input) { f[key] = input; return el('div', null, [el('label', { class: 'f' }, [label, hint ? el('span', { class: 'hint', text: '  ' + hint }) : null]), input]); }
+  var filesBox = el('div');
+  function drawFiles() {
+    filesBox.innerHTML = '';
+    d.files.forEach(function (file, i) {
+      filesBox.appendChild(el('div', { class: 'file' }, [
+        el('input', { type: 'text', value: file.label, title: 'Button text, e.g. PDF', oninput: function (e) { file.label = e.target.value; } }),
+        el('span', { class: 'path', text: file.path.split('/').pop() + (file.pending ? '  (new, will upload when you save)' : '') }),
+        file.pending ? null : el('a', { href: '../' + file.path.split('/').map(encodeURIComponent).join('/'), target: '_blank', rel: 'noopener', text: 'open' }),
+        el('button', { class: 'danger', text: '✕', title: 'Take this file off the paper', onclick: function () { d.files.splice(i, 1); uploads = uploads.filter(function (u) { return u.path !== file.path; }); drawFiles(); } })
+      ]));
+    });
+  }
+  var drop = el('div', { class: 'drop', html: '📄 <b>Drag a PDF or Word file here</b><br>or click to choose one from your computer' });
+  var picker = el('input', { type: 'file', accept: '.pdf,.doc,.docx,.ppt,.pptx', multiple: true, hidden: true, onchange: function (e) { addFiles(e.target.files); picker.value = ''; } });
+  drop.onclick = function () { picker.click(); };
+  drop.ondragover = function (e) { e.preventDefault(); drop.classList.add('over'); };
+  drop.ondragleave = function () { drop.classList.remove('over'); };
+  drop.ondrop = function (e) { e.preventDefault(); drop.classList.remove('over'); addFiles(e.dataTransfer.files); };
+  function addFiles(list) {
+    Array.prototype.forEach.call(list, function (file) {
+      if (file.size > 90 * 1024 * 1024) { alert(file.name + ' is too large (over 90 MB).'); return; }
+      var ext = (file.name.split('.').pop() || '').toLowerCase();
+      var label = { pdf: 'PDF', doc: 'DOC', docx: 'DOCX', ppt: 'Slides', pptx: 'Slides' }[ext] || ext.toUpperCase();
+      var clean = file.name.replace(/[^\w.\-]+/g, '-').replace(/-+/g, '-');
+      var folder = d.folder || String(f.n.value || d.n).trim();
+      var path = 'Papers/' + folder + '/' + clean;
+      var rd = new FileReader();
+      rd.onload = function () {
+        var b64 = String(rd.result).split(',')[1];
+        uploads = uploads.filter(function (u) { return u.path !== path; }).concat([{ path: path, b64: b64 }]);
+        d.files = d.files.filter(function (x) { return x.path !== path; });
+        if (ext === 'pdf') d.files.unshift({ label: label, path: path, pending: true }); else d.files.push({ label: label, path: path, pending: true });
+        drawFiles();
+      };
+      rd.readAsDataURL(file);
+    });
+  }
+  var checks = el('div', { class: 'checks' }, S.site.areas.slice().sort(function (a, b) { return a.order - b.order; }).map(function (a) {
+    return el('label', null, [el('input', { type: 'checkbox', value: a.slug, checked: d.topics.indexOf(a.slug) >= 0 }), (a.icon ? a.icon + ' ' : '') + (a.card_title || a.title)]);
+  }));
+  var form = el('div', { class: 'card' }, [
+    el('h2', { text: isNew ? 'Add a paper' : 'Edit paper #' + d.n, style: 'margin-top:0' }),
+    field('title', 'Title', '', el('input', { type: 'text', value: d.title })),
+    el('div', { class: 'row', style: 'align-items:flex-start' }, [
+      el('div', { style: 'flex:1;min-width:140px' }, [field('n', 'Paper number', '', el('input', { type: 'text', value: d.n }))]),
+      el('div', { style: 'flex:1;min-width:140px' }, [field('year', 'Year', '', el('input', { type: 'number', value: d.year || '', min: 1950, max: 2100 }))])
+    ]),
+    field('authors', 'Authors', 'separate with commas', el('input', { type: 'text', value: (d.authors || []).join(', ') })),
+    field('venue', 'Journal / conference', '', el('input', { type: 'text', value: d.venue || '' })),
+    field('summary', 'Summary', 'shown under the title', el('textarea', { rows: 8, text: d.summary || '' })),
+    el('label', { class: 'f', text: 'Files' }), filesBox, drop, picker,
+    el('label', { class: 'f', text: 'Show this paper in these sections' }), checks,
+    el('div', { class: 'checks' }, [el('label', null, [f.highlight = el('input', { type: 'checkbox', checked: !!d.highlight }), 'Highlight this paper (colored background)'])]),
+    el('details', null, [el('summary', { text: 'More options' }),
+      field('doi', 'DOI', 'e.g. 10.1007/s10701-023-00705-x', el('input', { type: 'text', value: d.doi || '' })),
+      field('url', 'Link to the publisher’s page', '', el('input', { type: 'text', value: d.url || '' })),
+      el('div', { class: 'checks' }, [el('label', null, [f.archive = el('input', { type: 'checkbox', checked: d.archive !== false }), 'List on the “All Publications” page'])])
+    ])
+  ]);
+  var saveBtn = el('button', { class: 'primary', text: isNew ? 'Add paper to website' : 'Save changes' });
+  var bar = el('div', { class: 'bar' }, [saveBtn, el('button', { text: 'Cancel', onclick: function () { history.replaceState(null, '', location.pathname + location.search); render(); } })]);
+  $app.appendChild(form); $app.appendChild(bar);
+  drawFiles();
+  f.title.focus();
+  saveBtn.onclick = function () {
+    var out = clone(d);
+    out.title = f.title.value.trim();
+    out.n = f.n.value.trim().replace(/^#/, '');
+    out.year = parseInt(f.year.value, 10) || null;
+    out.authors = f.authors.value.split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+    out.venue = f.venue.value.trim();
+    out.summary = f.summary.value.trim();
+    out.doi = f.doi.value.trim().replace(/^https?:\/\/(dx\.)?doi\.org\//, '');
+    out.url = f.url.value.trim();
+    out.highlight = f.highlight.checked;
+    out.archive = f.archive.checked;
+    out.topics = Array.prototype.filter.call(checks.querySelectorAll('input'), function (c) { return c.checked; }).map(function (c) { return c.value; });
+    out.files = out.files.map(function (x) { return { label: (x.label || 'File').trim(), path: x.path }; });
+    if (!out.folder) out.folder = out.n;
+    if (!out.title) { alert('Please enter a title.'); f.title.focus(); return; }
+    if (!/^\d+[a-z]?$/i.test(out.n)) { alert('The paper number should look like 318 or 272b.'); f.n.focus(); return; }
+    if (S.papers.some(function (x) { return x.n === out.n && (isNew || x.n !== p.n); })) { alert('There is already a paper #' + out.n + '. Please choose another number.'); f.n.focus(); return; }
+    // fix upload paths if the number was changed after dropping files
+    uploads.forEach(function (u) { if (!d.folder && u.path.indexOf('Papers/' + out.n + '/') !== 0) { var np = 'Papers/' + out.folder + '/' + u.path.split('/').pop(); out.files.forEach(function (x) { if (x.path === u.path) x.path = np; }); u.path = np; } });
+    var changed = isNew ? [] : Object.keys(FIELD_NAMES).filter(function (k) { return !same(k === 'files' ? (p.files || []) : p[k], out[k]); });
+    if (!isNew && !changed.length && !uploads.length) { toast('Nothing was changed.'); return; }
+    var np = isNew ? S.papers.concat([out]) : S.papers.map(function (x) { return x.n === p.n ? out : x; });
+    np.sort(byNum);
+    var msg = isNew ? 'Add paper #' + out.n + ': ' + out.title : 'Edit paper #' + out.n + ' (' + changed.map(function (k) { return FIELD_NAMES[k]; }).join(', ') + ')';
+    saveBtn.disabled = true; saveBtn.textContent = uploads.length ? 'Uploading and saving…' : 'Saving…';
+    commit(msg, np, null, uploads).then(function () { history.replaceState(null, '', location.pathname + location.search); render(); }, function (e) { saveBtn.disabled = false; saveBtn.textContent = isNew ? 'Add paper to website' : 'Save changes'; saveErr(e); });
+  };
+}
+
+/* ----- Sections ----- */
+function renderSections() {
+  var areas = S.site.areas.slice().sort(function (a, b) { return a.order - b.order; });
+  $app.appendChild(el('div', { class: 'row' }, [
+    el('button', { class: 'primary', text: '➕ Add a section', onclick: function () { editSection(null); } }),
+    el('button', { text: 'Edit home page text', onclick: editHome })
+  ]));
+  var box = el('div', { class: 'card' });
+  areas.forEach(function (a, i) {
+    var count = S.papers.filter(function (p) { return !p.hidden && (p.topics || []).indexOf(a.slug) >= 0; }).length;
+    box.appendChild(el('div', { class: 'change' }, [
+      el('div', { style: 'font-size:28px', text: a.icon || '📄' }),
+      el('div', { class: 'm' }, [el('div', { style: 'font-weight:600', text: a.card_title || a.title }), el('div', { class: 'muted', text: count + ' papers' })]),
+      el('button', { text: '↑', title: 'Move up', disabled: i === 0, onclick: function () { move(a, -1); } }),
+      el('button', { text: '↓', title: 'Move down', disabled: i === areas.length - 1, onclick: function () { move(a, 1); } }),
+      el('button', { text: 'Edit', onclick: function () { editSection(a); } })
+    ]));
+  });
+  $app.appendChild(box);
+  function move(a, dir) {
+    var ns = clone(S.site), list = ns.areas.sort(function (x, y) { return x.order - y.order; });
+    var i = list.findIndex(function (x) { return x.slug === a.slug; }), j = i + dir;
+    var t = list[i]; list[i] = list[j]; list[j] = t;
+    list.forEach(function (x, k) { x.order = k; });
+    commit('Move section "' + (a.card_title || a.title) + '" ' + (dir < 0 ? 'up' : 'down'), null, ns).then(render, saveErr);
+  }
+}
+function paras(s) { return s.split(/\n\s*\n/).map(function (x) { return x.replace(/\s*\n\s*/g, ' ').trim(); }).filter(Boolean); }
+function editSection(a) {
+  var isNew = !a;
+  var d = a ? clone(a) : { slug: '', title: '', subtitle: '', icon: '📄', card_title: '', card_text: '', card_count: '', description: [], order: S.site.areas.length, meta: '', page_title: '', heading: '', list_heading: 'Key Publications' };
+  history.replaceState(null, '', location.pathname + location.search + (a ? '#section=' + a.slug : ''));
+  $app.innerHTML = '';
+  var f = {};
+  function field(key, label, hint, input) { f[key] = input; return el('div', null, [el('label', { class: 'f' }, [label, hint ? el('span', { class: 'hint', text: '  ' + hint }) : null]), input]); }
+  $app.appendChild(el('div', { class: 'card' }, [
+    el('h2', { text: isNew ? 'Add a section' : 'Edit section', style: 'margin-top:0' }),
+    field('title', 'Section name', '', el('input', { type: 'text', value: d.title })),
+    field('subtitle', 'Subtitle', 'one line under the name', el('input', { type: 'text', value: d.subtitle || '' })),
+    field('icon', 'Icon', 'one emoji, e.g. 🌌 ⚡ 🔬', el('input', { type: 'text', value: d.icon || '', style: 'max-width:8rem' })),
+    field('card_text', 'Short text on the home page', '', el('textarea', { rows: 3, text: d.card_text || '' })),
+    field('description', 'Description at the top of the section page', 'leave an empty line between paragraphs', el('textarea', { rows: 12, text: (d.description || []).join('\n\n') })),
+    el('details', null, [el('summary', { text: 'More options' }),
+      field('heading', 'Heading on the section page', 'if different from the name', el('input', { type: 'text', value: d.heading || '' })),
+      field('card_title', 'Name on the home page', 'if different', el('input', { type: 'text', value: d.card_title || '' })),
+      field('card_count', 'Paper count on the home page', 'leave empty to count automatically', el('input', { type: 'text', value: d.card_count || '' })),
+      field('list_heading', 'Heading above the paper list', '', el('input', { type: 'text', value: d.list_heading || 'Key Publications' }))
+    ])
+  ]));
+  var saveBtn = el('button', { class: 'primary', text: isNew ? 'Add section to website' : 'Save changes' });
+  var btns = [saveBtn, el('button', { text: 'Cancel', onclick: function () { history.replaceState(null, '', location.pathname + location.search); render(); } })];
+  if (!isNew) btns.push(el('button', { class: 'danger', text: 'Remove this section', style: 'margin-left:auto', onclick: function () {
+    if (!confirm('Remove the section "' + (d.card_title || d.title) + '" from the website?\n\nThe papers stay on the website (in All Publications and any other sections). You can bring the section back with Undo.')) return;
+    var ns = clone(S.site); ns.areas = ns.areas.filter(function (x) { return x.slug !== d.slug; }).sort(function (x, y) { return x.order - y.order; });
+    ns.areas.forEach(function (x, k) { x.order = k; });
+    var np = clone(S.papers); np.forEach(function (p) { p.topics = (p.topics || []).filter(function (t) { return t !== d.slug; }); });
+    commit('Remove section "' + (d.card_title || d.title) + '"', np, ns).then(function () { history.replaceState(null, '', location.pathname + location.search); render(); }, saveErr);
+  } }));
+  $app.appendChild(el('div', { class: 'bar' }, btns));
+  f.title.focus();
+  saveBtn.onclick = function () {
+    var out = clone(d);
+    ['title', 'subtitle', 'icon', 'card_text', 'heading', 'card_title', 'card_count', 'list_heading'].forEach(function (k) { out[k] = f[k].value.trim(); });
+    out.description = paras(f.description.value);
+    if (!out.title) { alert('Please enter a section name.'); return; }
+    if (isNew) {
+      var s = slugify(out.title), k = 2, base = s;
+      var taken = { index: 1, papers: 1, search: 1, cv: 1, research: 1, synopsis: 1, handelp: 1, QuantumBib: 1 };
+      while (taken[s] || S.site.areas.some(function (x) { return x.slug === s; })) s = base + '-' + (k++);
+      out.slug = s;
+      out.meta = out.meta || (out.description[0] || out.subtitle || out.title).slice(0, 250);
+    }
+    var ns = clone(S.site);
+    if (isNew) ns.areas.push(out); else ns.areas = ns.areas.map(function (x) { return x.slug === d.slug ? out : x; });
+    if (!isNew && same(a, out)) { toast('Nothing was changed.'); return; }
+    saveBtn.disabled = true; saveBtn.textContent = 'Saving…';
+    commit((isNew ? 'Add section "' : 'Edit section "') + (out.card_title || out.title) + '"', null, ns).then(function () {
+      history.replaceState(null, '', location.pathname + location.search); render();
+      if (isNew) toast('✓ Section added. Now open a paper, click Edit, and tick "' + out.title + '" to put papers in it.', 'ok', 12000);
+    }, function (e) { saveBtn.disabled = false; saveErr(e); });
+  };
+}
+function editHome() {
+  $app.innerHTML = '';
+  var ta = el('textarea', { rows: 10, text: (S.site.intro || []).join('\n\n') });
+  $app.appendChild(el('div', { class: 'card' }, [el('h2', { text: 'Home page: "About This Archive"', style: 'margin-top:0' }),
+    el('p', { class: 'hint', text: 'Leave an empty line between paragraphs.' }), ta]));
+  var saveBtn = el('button', { class: 'primary', text: 'Save changes' });
+  $app.appendChild(el('div', { class: 'bar' }, [saveBtn, el('button', { text: 'Cancel', onclick: render })]));
+  saveBtn.onclick = function () {
+    var ns = clone(S.site); ns.intro = paras(ta.value);
+    if (same(ns.intro, S.site.intro)) { toast('Nothing was changed.'); return; }
+    saveBtn.disabled = true;
+    commit('Edit home page text', null, ns).then(render, function (e) { saveBtn.disabled = false; saveErr(e); });
+  };
+}
+
+/* ----- Recent changes + Undo ----- */
+function renderHistory() {
+  var box = el('div', { class: 'card' }, [el('p', { class: 'muted', text: 'Loading recent changes…' })]);
+  $app.appendChild(el('p', { class: 'muted', text: 'Every change is kept. Undo puts back what was there before that change, without disturbing later changes to other papers.' }));
+  $app.appendChild(box);
+  gh('/commits?sha=' + BRANCH + '&path=data&per_page=30').then(function (list) {
+    box.innerHTML = '';
+    list.forEach(function (c) {
+      var msg = c.commit.message.split('\n')[0];
+      box.appendChild(el('div', { class: 'change' }, [
+        el('div', { class: 'm' }, [el('div', { text: msg }), el('div', { class: 'muted', style: 'font-size:15px', text: fmtDate(c.commit.author.date) })]),
+        c.parents.length ? el('button', { text: 'Undo', onclick: function (e) { undo(c, msg, e.target); } }) : null
+      ]));
+    });
+  }).catch(function (e) { box.textContent = 'Could not load the list (' + e.message + ').'; });
+}
+function jsonAt(path, ref) { return readFileAt(path, ref).then(function (r) { return JSON.parse(r.text); }, function (e) { if (e.status === 404) return null; throw e; }); }
+function undo(c, msg, btn) {
+  if (!confirm('Undo this change?\n\n"' + msg + '"')) return;
+  btn.disabled = true;
+  var parent = c.parents[0].sha;
+  Promise.all([jsonAt(PAPERS, parent), jsonAt(PAPERS, c.sha), jsonAt(SITE, parent), jsonAt(SITE, c.sha)]).then(function (r) {
+    var bp = r[0] || [], ap = r[1] || [], bs = r[2] || { areas: [], intro: [] }, as = r[3] || { areas: [], intro: [] };
+    var warn = [];
+    // papers: record-level revert keyed by number
+    var np = clone(S.papers), pChanged = false;
+    var bMap = {}, aMap = {}; bp.forEach(function (p) { bMap[p.n] = p; }); ap.forEach(function (p) { aMap[p.n] = p; });
+    Object.keys(Object.assign({}, bMap, aMap)).forEach(function (n) {
+      if (same(bMap[n], aMap[n])) return;
+      var cur = np.findIndex(function (p) { return p.n === n; });
+      if (cur >= 0 && aMap[n] && !same(np[cur], aMap[n])) warn.push('#' + n);
+      if (bMap[n]) { if (cur >= 0) np[cur] = clone(bMap[n]); else np.push(clone(bMap[n])); }
+      else if (cur >= 0) np.splice(cur, 1);
+      pChanged = true;
+    });
+    // site: per-section + intro
+    var ns = clone(S.site), sChanged = false;
+    if (!same(bs.intro, as.intro)) { ns.intro = clone(bs.intro); sChanged = true; }
+    var bA = {}, aA = {}; bs.areas.forEach(function (x) { bA[x.slug] = x; }); as.areas.forEach(function (x) { aA[x.slug] = x; });
+    Object.keys(Object.assign({}, bA, aA)).forEach(function (s) {
+      if (same(bA[s], aA[s])) return;
+      var cur = ns.areas.findIndex(function (x) { return x.slug === s; });
+      if (bA[s]) { if (cur >= 0) ns.areas[cur] = clone(bA[s]); else ns.areas.push(clone(bA[s])); }
+      else if (cur >= 0) ns.areas.splice(cur, 1);
+      sChanged = true;
+    });
+    if (!pChanged && !sChanged) { toast('Nothing to undo: that change is already undone.'); btn.disabled = false; return; }
+    if (warn.length && !confirm('Paper ' + warn.join(', ') + ' was changed again after this. Undo anyway? (The later change to that paper will also be undone.)')) { btn.disabled = false; return; }
+    np.sort(byNum);
+    return commit('Undo: ' + msg, pChanged ? np : null, sChanged ? ns : null).then(render);
+  }).catch(function (e) { btn.disabled = false; saveErr(e); });
+}
+
+/* ---------- start ---------- */
+function boot() {
+  if (BRANCH !== 'main') { var tm = document.getElementById('testmode'); tm.hidden = false; tm.textContent = 'TEST MODE: branch ' + BRANCH; }
+  if (!token) return needLink();
+  $app.innerHTML = '<div class="center muted">Loading…</div>';
+  return load().then(function () {
+    document.getElementById('tabs').hidden = false;
+    var h = location.hash;
+    var mp = h.match(/paper=([^&]+)/), ms = h.match(/section=([^&]+)/);
+    if (mp) { var p = S.papers.filter(function (x) { return x.n === decodeURIComponent(mp[1]); })[0]; if (p) { render(); return editPaper(p); } }
+    if (ms) { var a = S.site.areas.filter(function (x) { return x.slug === decodeURIComponent(ms[1]); })[0]; if (a) { tab = 'sections'; document.querySelectorAll('#tabs button').forEach(function (b) { b.classList.toggle('on', b.dataset.tab === 'sections'); }); return editSection(a); } }
+    render();
+  }).catch(function (e) {
+    if (e.message === 'AUTH') return needLink('Your editing access has expired or was turned off.');
+    $app.innerHTML = '';
+    $app.appendChild(el('div', { class: 'card center' }, [el('h2', { text: 'Could not connect to GitHub.' }), el('p', { class: 'muted', text: 'Please check the internet connection and reload the page. (' + e.message + ')' })]));
+  });
+}
+window.addEventListener('hashchange', function () { if (/paper=|section=/.test(location.hash)) boot(); });
+boot();
+})();
+</script>
+</body>
+</html>

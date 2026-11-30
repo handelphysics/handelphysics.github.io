@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P.H. Handel Research Archive</title>
+<meta name="description" content="{{META}}">
+<link rel="canonical" href="https://handelphysics.com/">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>P.H. Handel Research Archive</h1>
+            <p class="subtitle">Pioneering Quantum Noise Theory and Its Applications (1958-present)</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-content">
+            <div class="logo">Research Archive</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="#focus-areas">Focus Areas</a>
+                <a href="papers.html">All Publications</a>
+                <a href="handelp.html">UMSL Profile</a>
+                <form class="nav-search" action="search.html" role="search"><input type="search" name="q" placeholder="Search papers…" aria-label="Search papers"></form>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="intro">
+            <form class="home-search" action="search.html" role="search">
+                <input type="search" name="q" placeholder="Search all papers — try “gravidyn”, “ball lightning”, “Morkoç”" aria-label="Search all papers">
+                <button type="submit">Search</button>
+            </form>
+            <h2>About This Archive</h2>
+{{INTRO}}
+        </section>
+
+        <section id="focus-areas">
+            <h2 style="text-align: center; color: var(--primary-color); margin-bottom: 2rem; font-size: 2rem;">Major Research Focus Areas</h2>
+
+            <div class="focus-areas">
+{{CARDS}}
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 P.H. Handel Research Archive | University of Missouri - St. Louis</p>
+        <p>For inquiries: <a href="mailto:phasenoisehandel@gmail.com" style="color: white;">phasenoisehandel@gmail.com</a> | <a href="handelp.html" style="color: white;">P.H. Handel homepage</a></p>
+    </footer>
+{{SCRIPTS}}
+</body>
+</html>

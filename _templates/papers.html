@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Publications &mdash; P.H. Handel Research Archive</title>
+<meta name="description" content="Complete list of Peter H. Handel’s archived publications, with PDFs, Word originals and plain-language summaries of each paper.">
+<link rel="canonical" href="https://handelphysics.com/papers.html">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  .paperlist-wrap{max-width:1000px;margin:2rem auto;padding:0 1.25rem;}
+  .paperlist-wrap h1{color:var(--primary-color,#2c3e50);}
+  .backlink{display:inline-block;margin:1rem 0;font-weight:600;}
+  .lead{color:#555;}
+  .bulk{margin:.5rem 0 1rem;}
+  .bulk button{font:inherit;font-size:.85rem;padding:.35rem .7rem;margin-right:.4rem;cursor:pointer;
+    border:1px solid #cfd6dd;background:#fff;border-radius:5px;}
+  .bulk button:hover{background:var(--light-bg,#ecf0f1);}
+  table.allpapers{width:100%;border-collapse:collapse;font-size:.95rem;}
+  table.allpapers th{padding:.55rem .6rem;text-align:left;position:sticky;top:0;background:#fff;
+    color:#555;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;
+    border-bottom:2px solid #e5e5e5;z-index:2;}
+  tr.hd td{padding:.7rem .6rem .25rem;vertical-align:top;font-weight:600;}
+  tr.hd td.n{white-space:nowrap;font-weight:700;color:var(--primary-color,#2c3e50);}
+  tr.hd td.lk{white-space:nowrap;font-weight:400;}
+  tr.sm td{padding:0 .6rem .85rem 1.4rem;border-bottom:1px solid #eef1f4;}
+  .sum{color:#444;font-size:.88rem;line-height:1.6;cursor:pointer;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  tr.sm.open .sum{-webkit-line-clamp:unset;overflow:visible;}
+  .more{background:none;border:0;padding:0;margin-top:.25rem;font:inherit;font-size:.82rem;
+    cursor:pointer;color:var(--secondary-color,#3498db);font-weight:600;}
+  .more:hover{text-decoration:underline;}
+  tr.sm.none td{color:#999;font-style:italic;font-size:.88rem;padding-bottom:.85rem;}
+  .yr{color:#888;font-weight:400;white-space:nowrap;}
+  .sortbar button.on{background:var(--primary-color,#2c3e50);color:#fff;border-color:var(--primary-color,#2c3e50);}
+</style>
+</head>
+<body>
+  <div class="paperlist-wrap">
+    <a class="backlink" href="index.html">&larr; Back to home</a> &nbsp;·&nbsp; <a class="backlink" href="search.html">Search full text</a>
+    <h1>Complete Publications</h1>
+    <p class="lead">Every archived document in the collection, by paper number &mdash; {{LEAD}} include a plain-language summary shown inline. PDF where available, otherwise the Word document or slides. Titles from the author&rsquo;s master list.</p>
+    <div class="bulk sortbar">Sort: <button data-sort="num" class="on">Paper #</button><button data-sort="new">Newest first</button><button data-sort="old">Oldest first</button></div>
+    <div class="bulk">
+      <button onclick="document.querySelectorAll('tr.sm').forEach(function(r){r.classList.add('open');});document.querySelectorAll('.more').forEach(function(b){b.textContent='Show less';});">Expand all</button>
+      <button onclick="document.querySelectorAll('tr.sm').forEach(function(r){r.classList.remove('open');});document.querySelectorAll('.more').forEach(function(b){b.textContent='Show more';});">Collapse all</button>
+    </div>
+    <table class="allpapers">
+      <thead><tr><th style="width:4.5rem">#</th><th>Title</th><th>Files</th></tr></thead>
+      <tbody>
+{{ROWS}}
+      </tbody>
+    </table>
+    <a class="backlink" href="index.html">&larr; Back to home</a>
+  </div>
+<script>
+(function(){
+  var tb=document.querySelector('table.allpapers tbody');
+  var pairs=[].map.call(tb.querySelectorAll('tr.hd'),function(h,i){return {h:h,s:h.nextElementSibling,i:i,y:+h.dataset.y||0};});
+  document.querySelectorAll('.sortbar button').forEach(function(b){b.onclick=function(){
+    var k=b.dataset.sort;
+    document.querySelectorAll('.sortbar button').forEach(function(x){x.classList.toggle('on',x===b);});
+    pairs.slice().sort(function(a,c){return k==='num'?a.i-c.i:k==='new'?(c.y-a.y||c.i-a.i):(a.y-c.y||a.i-c.i);})
+      .forEach(function(p){tb.appendChild(p.h);if(p.s&&p.s.classList.contains('sm'))tb.appendChild(p.s);});
+  };});
+})();
+</script>
+{{SCRIPTS}}
+</body>
+</html>

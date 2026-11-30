@@ -1,0 +1,135 @@
+{
+ "intro": [
+  "This archive contains the complete scientific publications of Professor Peter H. Handel spanning 65 years of groundbreaking research in quantum physics, semiconductor devices, atmospheric electricity, and fundamental noise theory. Professor Handel's work has fundamentally transformed our understanding of 1/f noise as a quantum mechanical phenomenon, with profound implications for modern electronics, precision sensors, quantum computing, and atmospheric science.",
+  "The archive includes <strong>317 publications</strong> organized into seven major research focus areas, representing collaborations with Nobel laureates and leading scientists worldwide."
+ ],
+ "areas": [
+  {
+   "slug": "quantum-1f-noise",
+   "title": "Quantum Theory of 1/f Noise",
+   "subtitle": "Fundamental quantum mechanical foundations of ubiquitous low-frequency noise",
+   "icon": "∫",
+   "card_title": "Quantum Theory of 1/f Noise",
+   "card_text": "Fundamental quantum mechanical theory explaining ubiquitous 1/f noise through infrared divergences and bremsstrahlung processes.",
+   "card_count": "~65 Papers",
+   "description": [
+    "Handel's most transformative contribution was developing the quantum mechanical theory of 1/f noise, demonstrating that this ubiquitous phenomenon arises from fundamental quantum processes rather than classical mechanisms. Beginning with his groundbreaking 1975 Physical Review Letters papers identifying 1/f noise as an \"infrared phenomenon\" and culminating in his comprehensive 1980 Physical Review A paper establishing the rigorous quantum approach, Handel showed that 1/f noise originates from infrared divergences in bremsstrahlung and radiative corrections to carrier scattering processes.",
+    "This work fundamentally changed the field by explaining why the 1/f spectrum appears universally across diverse physical systems—from electronic devices to biological motors to gravitational wave detectors—as a consequence of quantum electrodynamics, not as device-specific empirical behavior. His theory unified decades of disconnected observations under a single quantum mechanical framework, established fundamental noise limits for all measurement systems, and provided predictive tools for minimizing noise through quantum optimization rather than purely empirical engineering approaches."
+   ],
+   "order": 0,
+   "meta": "Peter H. Handel’s quantum theory of 1/f noise: the foundational papers, coherent-state theory and applications.",
+   "page_title": "Quantum Theory of 1/f Noise",
+   "heading": "Quantum Theory of 1/f Noise",
+   "list_heading": "Key Publications (Selected)"
+  },
+  {
+   "slug": "gan-devices",
+   "title": "GaN & Wide-Bandgap Semiconductors",
+   "subtitle": "Piezoelectric quantum noise and reliability in nitride devices",
+   "icon": "⚡",
+   "card_title": "GaN & Wide-Bandgap Semiconductors",
+   "card_text": "Pioneering work on piezoelectric quantum noise in GaN HEMTs, establishing noise-reliability connections for RF power devices.",
+   "card_count": "~17 Papers",
+   "description": [
+    "Handel made pioneering contributions to understanding and optimizing noise, reliability, and performance in GaN-based heterostructure devices, particularly High Electron Mobility Field Effect Transistors (HEMTs/HFETs) for RF power amplifiers and high-frequency electronics. Through extensive collaborations with Hadis Morkoç and others from 2000 onward, Handel developed comprehensive theoretical frameworks for piezoelectric quantum 1/f noise in GaN/AlGaN heterostructures, showing how strain-induced polarization fields and crystal structure uniquely affect noise generation in nitride semiconductors.",
+    "His research fundamentally changed GaN device development by establishing that 1/f noise measurements serve as diagnostic windows into device stability and reliability, enabling non-destructive prediction of degradation and failure modes. This work provided the theoretical foundation for optimizing device geometry, material quality, and operating conditions to minimize phase noise in oscillators and maximize sensitivity in detectors, directly enabling the revolution in GaN-based power amplifiers, radar systems, and 5G wireless infrastructure."
+   ],
+   "order": 1,
+   "meta": "Peter H. Handel’s papers on quantum 1/f noise in GaN and wide-bandgap semiconductor devices: HFETs, MODFETs, diodes and QWIPs.",
+   "page_title": "GaN & Wide-Bandgap Semiconductors",
+   "heading": "GaN & Wide-Bandgap Semiconductor Devices",
+   "list_heading": "Key Publications"
+  },
+  {
+   "slug": "atmospheric-physics",
+   "title": "Atmospheric Electricity & Ball Lightning",
+   "subtitle": "Maser-caviton theory and polarization catastrophe mechanism",
+   "icon": "⚡",
+   "card_title": "Atmospheric Electricity & Ball Lightning",
+   "card_text": "Revolutionary maser-caviton theory and polarization catastrophe mechanism explaining thunderstorm electrification.",
+   "card_count": "~25 Papers",
+   "description": [
+    "Handel developed revolutionary theories explaining thunderstorm electrification and ball lightning through the polarization catastrophe mechanism and maser-caviton model. His polarization catastrophe theory (1980s-2007) demonstrated that clouds are inherently unstable and spontaneously develop multiple horizontal space charge layers when ice crystals nucleated on dust particles acquire giant dipole moments, explaining thunderstorm electrification without requiring pre-existing charge separation.",
+    "His maser-caviton ball lightning theory (1988-present) proposed that ball lightning is a self-sustaining plasma sphere fed by atmospheric maser radiation, explaining previously mysterious observations including controlled motion, passage through barriers, energy content, humming sounds, spiking behavior, and explosive damage. This work fundamentally changed atmospheric physics by providing the first rigorous physical mechanisms for these century-old phenomena."
+   ],
+   "order": 2,
+   "meta": "Peter H. Handel’s maser-caviton theory of ball lightning and papers on atmospheric electricity.",
+   "page_title": "Atmospheric Electricity & Ball Lightning",
+   "heading": "Atmospheric Electricity & Ball Lightning",
+   "list_heading": "Key Publications"
+  },
+  {
+   "slug": "sensors",
+   "title": "Precision Sensors & MEMS Resonators",
+   "subtitle": "Quantum noise limits in biochemical sensors and nanoscale detection",
+   "icon": "🔬",
+   "card_title": "Precision Sensors & MEMS",
+   "card_text": "Quantum noise limits in biochemical sensors, piezoelectric resonators, and nanoscale detection systems.",
+   "card_count": "~28 Papers",
+   "description": [
+    "Handel established fundamental quantum noise limits for micro- and nano-scale sensors, including biochemical FET sensors, piezoelectric resonators, quartz crystal microbalances, MEMS oscillators, and scanning probe microscopes. His research (1983-present) demonstrated that quantum 1/f noise establishes ultimate detection limits for mass sensing, molecular binding detection, and frequency stability through fundamental size fluctuations in piezoelectric transducers and quantum fluctuations in electronic sensing currents.",
+    "This work fundamentally changed sensor design methodology by shifting focus from purely maximizing signal gain to quantum optimization strategies that minimize fundamental noise contributions, enabling rational design of ultra-sensitive biosensors for medical diagnostics, environmental monitoring, and homeland security applications."
+   ],
+   "order": 3,
+   "meta": "Peter H. Handel’s papers on noise in precision sensors, MEMS and piezoelectric resonators and biodetectors.",
+   "page_title": "Precision Sensors & MEMS",
+   "heading": "Precision Sensors & MEMS Resonators",
+   "list_heading": "Key Publications"
+  },
+  {
+   "slug": "oscillators",
+   "title": "Phase Noise & Frequency Standards",
+   "subtitle": "Quantum 1/f noise in oscillators, clocks, and timing systems",
+   "icon": "⌚",
+   "card_title": "Phase Noise & Frequency Standards",
+   "card_text": "Fundamental theory connecting quantum 1/f noise to phase noise in oscillators, clocks, and timing systems.",
+   "card_count": "~22 Papers",
+   "description": [
+    "Handel developed comprehensive theories connecting baseband 1/f noise to phase noise and frequency instability in oscillators, frequency synthesizers, atomic clocks, and precision timing systems. His work (1979-present) on quartz resonators, MEMS oscillators, and semiconductor-based oscillators established that quantum 1/f noise in the active device and resonator upconverts to close-in phase noise sidebands, fundamentally limiting frequency stability and timing jitter.",
+    "This work fundamentally changed oscillator design by demonstrating that phase noise is not merely a technical nuisance but reflects fundamental quantum mechanical processes, establishing that ultimate frequency stability is limited by quantum decoherence rates rather than only by engineering factors, providing the theoretical foundation for next-generation ultra-stable oscillators needed for GPS, 5G, quantum computing, and gravitational wave detection."
+   ],
+   "order": 4,
+   "meta": "Peter H. Handel’s papers on phase noise in oscillators, quartz resonators and frequency standards.",
+   "page_title": "Phase Noise & Frequency Standards",
+   "heading": "Phase Noise & Frequency Standards",
+   "list_heading": "Key Publications"
+  },
+  {
+   "slug": "nanotechnology",
+   "title": "Quantum Effects in Nanotechnology",
+   "subtitle": "Quantum proximity effects and noise limits in nanoscale devices",
+   "icon": "⚛️",
+   "card_title": "Quantum Nanotechnology",
+   "card_text": "Quantum proximity effects, decoherence, and fundamental noise limits in nanoscale and quantum devices.",
+   "card_count": "~15 Papers",
+   "description": [
+    "Handel pioneered analysis of quantum 1/f noise in nanoscale and quantum devices including quantum dots, nanowires, molecular electronics, spintronic devices, quantum well photodetectors, resonant tunneling diodes, and quantum computing elements. His research (1998-present) on the quantum 1/f proximity effect showed that noise in closely-spaced nanostructures depends on separation distance through quantum entanglement, while his work on decoherence demonstrated that quantum 1/f noise represents a fundamental limit on qubit coherence times.",
+    "This work fundamentally changed the roadmap for nanoelectronics and quantum technology by demonstrating that Moore's Law scaling faces fundamental quantum noise barriers independent of fabrication capabilities, establishing ultimate size limits for classical devices while simultaneously providing optimization strategies for quantum devices that exploit rather than fight quantum mechanical effects."
+   ],
+   "order": 5,
+   "meta": "Peter H. Handel’s papers on quantum nanotechnology, decoherence and emerging devices.",
+   "page_title": "Quantum Nanotechnology",
+   "heading": "Quantum Effects in Nanotechnology & Emerging Devices",
+   "list_heading": "Key Publications"
+  },
+  {
+   "slug": "astrophysics-cosmology",
+   "title": "Astrophysics & Cosmology",
+   "subtitle": "Dark matter and dark energy as features of space-time",
+   "icon": "🌌",
+   "card_title": "Astrophysics & Cosmology",
+   "card_text": "Dark matter and dark energy derived from Einstein’s equations as features of space-time: galactic rotation curves, the Tully–Fisher relation and the cosmological constant.",
+   "card_count": "2 Papers",
+   "description": [
+    "In the standard &Lambda;CDM picture of cosmology, about 27% of the universe is dark matter and about 68% is dark energy, and neither has been identified. Searches for dark-matter particles such as WIMPs, axions and sterile neutrinos have so far come up empty. Handel’s recent work proposes that neither requires new particles or new physics: both follow from Einstein’s general relativity once the gravitational field of the universe itself is taken into account.",
+    "In this picture, dark matter is the energy of the <em>coherent gravitational field of the universe</em>, a field that is in large part its own source. This field energy is drawn into galaxies and clusters in proportion to their own gravitational field, following a single universal density formula. From it come the flat rotation curves of stars in galaxies and the baryonic Tully–Fisher relation, without adjustable dark-matter halos. The follow-up work extends the same space-time approach to dark energy and the cosmological constant."
+   ],
+   "order": 6,
+   "meta": "Peter H. Handel’s theory of dark matter and dark energy as features of space-time, derived from Einstein’s equations: rotation curves, the Tully–Fisher relation and the cosmological constant.",
+   "page_title": "Astrophysics & Cosmology",
+   "heading": "Astrophysics & Cosmology",
+   "list_heading": "Key Publications"
+  }
+ ],
+ "home_meta": "Research archive of physicist Peter H. Handel (UMSL): quantum 1/f noise theory, GaN and wide-bandgap devices, ball lightning, sensors, oscillators and nanotechnology, with full-text papers 1966–2023."
+}

@@ -1,0 +1,60 @@
+name: Build and publish website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Install text extractors (for search)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils catdoc
+      - name: Build site
+        run: python3 -I _tools/build_site.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  changelog:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Post to the "Site change log" issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -I _tools/changelog.py HEAD~1 HEAD > note.md || true
+          [ -s note.md ] || { echo "No content changes."; exit 0; }
+          num=$(gh issue list --state open --search 'in:title "Site change log"' --json number --jq '.[0].number')
+          if [ -z "$num" ]; then
+            num=$(gh issue create --title "Site change log" --body "Every change made with the website editor is listed here. Subscribe to this issue to get an email for each change." | grep -o '[0-9]*$')
+          fi
+          gh issue comment "$num" --body-file note.md

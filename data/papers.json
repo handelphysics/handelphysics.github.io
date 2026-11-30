@@ -1,0 +1,3878 @@
+[
+ {
+  "n": "8",
+  "folder": "8",
+  "title": "Instabilities, Turbulence and Flicker-Noise in Semiconductors I, Instabilities without Considering Magnetic Fields",
+  "year": 1966,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Zeitschrift für Naturforschung 21a (1966)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper represents Handel's early PhD thesis work on instabilities, turbulence and flicker-noise in semiconductors Part 1, focusing on instabilities without considering magnetic fields. The research establishes theoretical foundations for understanding plasma instabilities in semiconductor materials as a source of low-frequency noise, analyzing current-driven instabilities, charge carrier turbulence, and their manifestation as 1/f noise characteristics in semiconductor devices, forming the first part of a comprehensive three-part series that constituted Handel's doctoral dissertation.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/8/10.1515_zna-1966-0511.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "9",
+  "folder": "9",
+  "title": "Instabilities, Turbulence and Flicker-Noise in Semiconductors II, Current Instabilities Induced by their own Magnetic Field",
+  "year": 1966,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Zeitschrift für Naturforschung 21a (1966)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper represents the second part of Handel's PhD thesis on instabilities, turbulence and flicker-noise in semiconductors, focusing on current instabilities induced by their own magnetic field. The research extends the instability analysis by including self-generated magnetic field effects from high current densities in semiconductors, showing how current flow creates magnetic fields that couple back to modify carrier dynamics and produce additional instability mechanisms contributing to 1/f noise and turbulent behavior in semiconductor devices.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/9/10.1515_zna-1966-0512.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "10",
+  "folder": "10",
+  "title": "Instabilities, Turbulence and Flicker-Noise in Semiconductors III, Turbulence in Semiconductor Plasma and Flicker-Noise",
+  "year": 1966,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Zeitschrift für Naturforschung 21a (1966)",
+  "doi": "10.1515/zna-1966-0513",
+  "url": "",
+  "summary": "This paper presents the third part of Handel's PhD thesis on instabilities, turbulence and flicker-noise in semiconductors, focusing specifically on turbulence in semiconductor plasma and its relationship to 1/f noise. The work develops a theoretical framework connecting plasma turbulence phenomena in semiconductors to the observed low-frequency 1/f noise characteristics, building upon the magnetic field and current instability analyses presented in the previous two parts of the thesis series.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/10/10.1515_zna-1966-0513.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "13",
+  "folder": "13",
+  "title": "Cylindrically Symmetric Solution of Plasma Equations in an Intrinsic Semiconductor",
+  "year": 1968,
+  "authors": [
+   "P.H. Handel",
+   "R.S. Iacomi",
+   "M. Naumescu"
+  ],
+  "venue": "Z. fuer. Naturforschung, 23A, 482-485 (1968).",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Iacomi, and Naumescu presents a cylindrically symmetric solution to plasma equations in intrinsic semiconductors. The work derives mathematical solutions for plasma behavior in semiconductor materials with cylindrical symmetry, contributing to the understanding of charge carrier dynamics and plasma equilibria in semiconductor systems without the presence of external doping.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/13/10.1515_zna-1968-0402.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "17",
+  "folder": "17",
+  "title": "Recoilless Spin-Flip in the Magnetic Scattering of Cold Neutrons",
+  "year": 1969,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Zeitschrift für Naturforschung 24a, 1646-1659 (1969).",
+  "doi": "",
+  "url": "",
+  "summary": "This paper examines recoilless spin-flip processes in the magnetic scattering of cold neutrons. Handel develops theoretical predictions for neutron scattering phenomena where the spin orientation changes without momentum transfer (recoilless), analogous to the Mössbauer effect but applied to neutron magnetic scattering, with implications for neutron optics and the study of magnetic materials using cold neutron beams.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/17/10.1515_zna-1969-1030.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "19",
+  "folder": "",
+  "title": "Turbulence Theory for the Current Carriers in Solids and a Theory of 1/f Noise",
+  "year": 1971,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Physical Review A3, 2066-2073 (1971)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "20",
+  "folder": "20",
+  "title": "Van der Waals Interactions and Exciton Condensation",
+  "year": 1971,
+  "authors": [
+   "P.H. Handel",
+   "C. Kittel"
+  ],
+  "venue": "Proc. of the National Academy of Sciences, New York, Vol.68, No.12 (December 1971) 3120-3121.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Nobel laureate Charles Kittel, published in the Proceedings of the National Academy of Sciences, investigates the interplay between van der Waals interactions and exciton condensation in semiconductor systems. The work explores how long-range van der Waals forces influence the collective behavior of excitons (bound electron-hole pairs), contributing to understanding of quantum many-body effects and potential Bose-Einstein condensation of excitons in solid-state systems.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/20/handel-kittel-1971-van-der-waals-interactions-and-exciton-condensation.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "25",
+  "folder": "",
+  "title": "1/f Noise - an 'Infrared' Phenomenon",
+  "year": 1975,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Physical Review Letters 34, 1492-1495 (1975)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "26",
+  "folder": "",
+  "title": "Nature of 1/f Phase Noise",
+  "year": 1975,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Physical Review Letters 34, 1495-1498 (1975)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "27",
+  "folder": "",
+  "title": "Quantum Theory of 1/f Noise",
+  "year": 1975,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Physics Letters 53A, 438-440 (1975)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "28",
+  "folder": "28",
+  "title": "1/f Macroscopic Quantum Fluctuations of Electric Currents Due to Bremsstrahlung with Infrared Radiative Corrections",
+  "year": 1975,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Zeitschrift fuer Naturforschung 30a, 1201-1202 (1975).",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel presents the quantum approach to 1/f noise, published in Physical Review A in 1980. This landmark paper establishes rigorous quantum mechanical foundations for understanding 1/f noise as a fundamental quantum effect arising from infrared divergences in bremsstrahlung processes and radiative corrections to scattering, providing theoretical framework that explains the universal 1/f spectrum observed across diverse physical systems as a consequence of quantum electrodynamics, representing a major advance in fundamental noise theory with broad technological implications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/28/10.1515_zna-1975-0915.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "35",
+  "folder": "",
+  "title": "Nature of 1/f Frequency Fluctuation in Quartz Crystal Resonators",
+  "year": 1979,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Solid-State Electronics 22, 875-876 (1979)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "36",
+  "folder": "",
+  "title": "Quantum Approach to 1/f Noise [LANDMARK PAPER]",
+  "year": 1980,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Physical Review 22A, 745-757 (1980)",
+  "doi": "10.1103/PhysRevA.22.745",
+  "url": "",
+  "summary": "This paper by Handel presents the quantum approach to 1/f noise, published in Physical Review A in 1980. This landmark paper establishes rigorous quantum mechanical foundations for understanding 1/f noise as a fundamental quantum effect arising from infrared divergences in bremsstrahlung processes and radiative corrections to scattering, providing theoretical framework that explains the universal 1/f spectrum observed across diverse physical systems as a consequence of quantum electrodynamics, representing a major advance in fundamental noise theory with broad technological implications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/28/10.1515_zna-1975-0915.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": true,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "47",
+  "folder": "",
+  "title": "Relation between 1/f Noise and Q-factor in Quartz Resonators at Room and Low Temperatures",
+  "year": 1981,
+  "authors": [
+   "J.J. Gagnepain",
+   "J. Uebersfeld",
+   "G. Goujon",
+   "P.H. Handel"
+  ],
+  "venue": "XXXV Annual Symp. on Frequency Control, Philadelphia (1981)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "48",
+  "folder": "",
+  "title": "Characteristic Functional of Quantum 1/f Noise",
+  "year": 1982,
+  "authors": [
+   "P.H. Handel",
+   "D. Wolf"
+  ],
+  "venue": "Physical Review A26, 3727-30 (1982)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "52",
+  "folder": "",
+  "title": "Polarization Catastrophe Theory of Cloud Electricity - A New Mechanism for Thunderstorm Electrification",
+  "year": 1985,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "J. Geophysical Research 90, 5857-5863 (1985)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "56",
+  "folder": "",
+  "title": "Quantum 1/f Noise from Piezoelectric Coupling",
+  "year": 1983,
+  "authors": [
+   "P.H. Handel",
+   "T. Musha"
+  ],
+  "venue": "Proc. VII Int. Conf. on Noise, Montpellier (1983)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "82",
+  "folder": "",
+  "title": "Coherent States Quantum 1/f Noise and the Quantum 1/f Effect",
+  "year": 1985,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Proc. VIII Int. Conf. on Noise in Physical Systems (1985)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "83",
+  "folder": "",
+  "title": "Gravidynamic Quantum 1/f Noise",
+  "year": 1985,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Proc. VIII Int. Conf. on Noise in Physical Systems (1985)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Witt presents a physical derivation of the coherent gravidynamic quantum 1/f effect. The work develops a theoretical framework showing that gravitational interactions at the quantum level contribute to 1/f noise through a coherent mechanism, potentially providing a fundamental connection between gravitational physics and low-frequency noise phenomena in physical systems, with implications for gravitational wave detection and tests of quantum gravity theories.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/222/Icnf03GravidynDerivPapercFF.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "88",
+  "folder": "",
+  "title": "Quantum 1/f Noise Associated with Ionized Impurity Scattering and Electron-phonon Scattering in Condensed Matter",
+  "year": 1985,
+  "authors": [
+   "G.S. Kousik",
+   "C.M. van Vliet",
+   "G. Bosman",
+   "P.H. Handel"
+  ],
+  "venue": "Advances in Physics 34, 663-702 (1985)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "102",
+  "folder": "",
+  "title": "Coherent Quantum 1/f Noise from Electron-Phonon Interactions",
+  "year": 1988,
+  "authors": [
+   "P.H. Handel",
+   "T. Musha"
+  ],
+  "venue": "Zeitschrift für Physik B 70, 515-516 (1988)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "110",
+  "folder": "",
+  "title": "Maser-Caviton Ball Lightning Mechanism",
+  "year": 1988,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Proc. VIII Int. Conf. on Atmospheric Electricity, Uppsala (1988)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "113",
+  "folder": "",
+  "title": "The Quantum 1/f Effect and the General Nature of 1/f Noise (Invited)",
+  "year": 1989,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Archiv für Elektronik und Übertragungstechnik (AEÜ) 43, 261-270 (1989)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "140",
+  "folder": "140",
+  "title": "A New Model of 1/f Noise in BAW Quartz Resonators",
+  "year": 1992,
+  "authors": [
+   "F.L. Walls",
+   "P.H. Handel",
+   "R. Besson",
+   "J.J. Gagnepain"
+  ],
+  "venue": "46th Annual Frequency Control Symposium (1992)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/140/WallsHandelIFCS1992p327QuartzQ1f.pdf"
+   }
+  ],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "159",
+  "folder": "",
+  "title": "1/f Noise Universality in High-Technology Applications (Invited)",
+  "year": 1994,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "1994 IEEE Int. Frequency Control Symp., Boston",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "160",
+  "folder": "",
+  "title": "Analysis of Quantum 1/f Effects in Frequency Standards",
+  "year": 1994,
+  "authors": [
+   "P.H. Handel",
+   "F.L. Walls"
+  ],
+  "venue": "1994 IEEE Int. Frequency Control Symp.",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "166",
+  "folder": "",
+  "title": "Coherent and Conventional Quantum 1/f Effect",
+  "year": 1996,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Physica Status Solidi b194, 393-409 (1996)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "174",
+  "folder": "",
+  "title": "Incoherence and Negative Entropy in the Quantum 1/f Effect of BAW and SAW Quartz Resonators",
+  "year": 1997,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "1997 IEEE Int. Frequency Control Symp., Orlando",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "178",
+  "folder": "",
+  "title": "Macroscopic Quantum Interference in the Conventional and Coherent Quantum 1/f Effect with Negative Quantum Entropy States",
+  "year": 1998,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "In \"Macroscopic Quantum Coherence\" (World Scientific, 1998)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "179",
+  "folder": "",
+  "title": "Calculation of Incoherent Quantum 1/f Frequency Fluctuations in Low-Q BAW and SAW Quartz Resonators",
+  "year": 1998,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "1998 IEEE Int. Frequency Control Symp., Pasadena",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "180",
+  "folder": "",
+  "title": "Quantum 1/f Effect in Semiconductor and Magnetic Structures With Nanoscale Dimensions",
+  "year": 1998,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "6th Foresight Conf. on Molecular Nanotechnology (1998)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "184",
+  "folder": "",
+  "title": "Low-Frequency Noise in Ultrathin Semiconductor Devices",
+  "year": 1998,
+  "authors": [
+   "P.H. Handel",
+   "R.D. Nelson"
+  ],
+  "venue": "7th van der Ziel Symposium (1998)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "186",
+  "folder": "",
+  "title": "Quantum 1/f Quartz Resonator Theory Versus Experiment",
+  "year": 1999,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "1999 Joint European Frequency and Time Forum and IEEE IFC Symp., Besancon",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "187",
+  "folder": "",
+  "title": "Quantum 1/f Effect in Ferroelectric LiNbO SAW Resonators",
+  "year": 1999,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "1999 Joint European Frequency and Time Forum and IEEE IFC Symp.",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "189",
+  "folder": "",
+  "title": "Quantum 1/f Effect in High-Technology Applications, Including Antennas and Ultra-thin Devices",
+  "year": 1999,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "15th Int. Conf. on Noise in Physical Systems (1999)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "190",
+  "folder": "",
+  "title": "Quantum 1/f Noise in Nanoscale Semiconductor and Magnetic Structures",
+  "year": 1999,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "15th Int. Conf. on Noise in Physical Systems (1999)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "192",
+  "folder": "",
+  "title": "The General Nature of Fundamental 1/f Noise in Oscillators and in the High-Technology Domain (Invited)",
+  "year": 2000,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Lecture Notes in Physics 550, Springer (2000)",
+  "doi": "10.1007/3-540-45463-2_12",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "quantum-1f-noise",
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "194",
+  "folder": "",
+  "title": "Quantum 1/f Effect in Nuclear Spin Decoherence Rate and in Nanodevices",
+  "year": 1999,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "7th Foresight Conference, Santa Clara (1999)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "195",
+  "folder": "",
+  "title": "Quantum 1/f Noise in GaN Materials and Devices",
+  "year": 2000,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "WOCSDICE 2000 Conference Proceedings",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "196",
+  "folder": "",
+  "title": "Quantum 1/f Effect and Quantum Computing",
+  "year": 2000,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "CASYS Int. Conf., Liege (2000)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "198",
+  "folder": "198",
+  "title": "Quantum 1/f Proximity Effect in Nanotechnology",
+  "year": 2000,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "8th Foresight Conf. on Molecular Nanotechnology (2000)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/198/Foresight12'00PaperW'98Nanotech.doc"
+   }
+  ],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "199",
+  "folder": "",
+  "title": "Quantum 1/f Noise in GaN/Al0.15Ga0.85N Doped Channel HFETs",
+  "year": 2000,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "8th van der Ziel Symposium, St. Louis (2000)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "200",
+  "folder": "200",
+  "title": "Expected 1/f Noise Reduction by Moderate Irradiation in High-Mobility Junctionless Nanodevices and Quantum 1/f noise in RTDs",
+  "year": 2000,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "8th van der Ziel Symposium, St. Louis (2000)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper discusses expected 1/f noise reduction through moderate irradiation in high-mobility junctionless nanodevices and examines quantum 1/f noise in Resonant Tunneling Diodes (RTDs). The work explores how controlled radiation exposure can modify defect structures to reduce low-frequency noise in nanoscale devices, and analyzes the fundamental quantum mechanical sources of 1/f noise in RTD structures used for high-frequency oscillators and quantum computing applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/200/VdZ'00RTDPaper.pdf"
+   }
+  ],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "201",
+  "folder": "",
+  "title": "Quantum 1/f Noise and Phonon Coherence in BAW and SAW Quartz Resonators",
+  "year": 2000,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "8th van der Ziel Symposium, St. Louis (2000)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "203",
+  "folder": "",
+  "title": "Quantum 1/f Effect in Spin-polarized Transport",
+  "year": 2000,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "8th van der Ziel Symposium (2000)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "204",
+  "folder": "",
+  "title": "Quantum 1/f Effect in Piezoelectric Sensors (Invited)",
+  "year": 2001,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "55th Int. Frequency Control Symp., Seattle (2001)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "205",
+  "folder": "205",
+  "title": "New Insights on Fundamental 1/f Noise Theory and Applications (Invited)",
+  "year": 2001,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Proc. 16th Int. Conf. on Noise in Physical Systems and 1/f Fluctuations (2001)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/205/ICNF'01InsightsHandelFinal.doc"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "209",
+  "folder": "",
+  "title": "Quantum 1/f Noise in GaN/AlGaN HFET's and Phase Noise in RTDs",
+  "year": 2001,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "WOCSDICE 2001, Sardinia",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "211",
+  "folder": "",
+  "title": "Fundamental Limit of Chemical and Biological Resonant Micro/Nano Sensors",
+  "year": 2001,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "9th Foresight Conf. on Molecular Nanotechnology (2001)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "214",
+  "folder": "214",
+  "title": "Quantum 1/f Noise in Epitaxial Lateral Overgrown GaN: Piezoelectric Effect",
+  "year": 2002,
+  "authors": [
+   "E.K. Sia",
+   "S.J. Chua",
+   "H.L. Hartnagel",
+   "P.H. Handel"
+  ],
+  "venue": "Semiconductor Science and Technology 17, 617-620 (2002)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Sia, Chua, Hartnagel, and Handel examines quantum 1/f noise in epitaxial lateral overgrown (ELO) GaN with particular focus on the piezoelectric effect. The research investigates how piezoelectric coupling in GaN crystal structures contributes to low-frequency 1/f noise, with implications for the design and optimization of GaN-based devices such as high-electron-mobility transistors (HEMTs) and optoelectronic components where noise performance is critical.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/214/SIA5'02Galley.sst_133764.pdf"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "215",
+  "folder": "",
+  "title": "Quantum 1/f Proximity Effect in Nanotechnology",
+  "year": 2002,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "J. of Nanoscience and Nanotechnology (2002)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "216",
+  "folder": "",
+  "title": "Linear Motor Speed Fluctuations and DNA Tension",
+  "year": 2002,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "J. of Nanoscience and Nanotechnology (2002)",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": false,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "217",
+  "folder": "217",
+  "title": "Quantum 1/f Optimization of Quantum Sensing in Spintronic, Electro-Optic and Nano-Devices (Invited)",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "SPIE Vol. 4999 (2003)",
+  "doi": "",
+  "url": "",
+  "summary": "This invited SPIE paper discusses quantum 1/f optimization of quantum sensing in spintronic, electro-optic and nano-devices. Handel presents strategies for minimizing fundamental 1/f noise in advanced sensing technologies by understanding and controlling the quantum mechanical origins of this noise, with applications to spin-based electronics, optical sensing systems, and nanoscale measurement devices where ultimate sensitivity is required for detecting chemical, biological, or physical signals.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/217/SPIE2.03InvitedFin.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "218",
+  "folder": "218",
+  "title": "The Nature of Fundamental 1/f Noise in Quantum Sensing Technology",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "SPIE Vol. 4999 (2003)",
+  "doi": "",
+  "url": "",
+  "summary": "This SPIE conference paper explores the nature of fundamental 1/f noise in quantum sensing technology, with particular emphasis on negative entropy and the uncertainty principle. Handel analyzes how quantum mechanical constraints, including Heisenberg's uncertainty relations, fundamentally limit noise performance in quantum sensing applications, and discusses the thermodynamic aspects of 1/f noise including non-equilibrium entropy production in high-precision measurement systems.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/218/SPIE2.03ContribFin.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "219",
+  "folder": "219",
+  "title": "Proof of Cloud Instability With Respect to the Formation of Several Horizontal Space Charge Layers",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "ICAE 2003 Versailles",
+  "doi": "",
+  "url": "",
+  "summary": "This paper presents proof of cloud instability with respect to the formation of several horizontal space charge layers. Handel demonstrates theoretically that atmospheric clouds are inherently unstable and will spontaneously develop multiple horizontal layers of separated electrical charge, contributing to the polarization catastrophe mechanism of thundercloud electrification and providing a physical basis for understanding the vertical electrical structure observed in cumulo-nimbus clouds and its role in lightning generation.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/219/ICAE1HandelInstabPaper3 03.pdf"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "220",
+  "folder": "220",
+  "title": "Ball Lightning Discharge Fed by an Atmospheric Maser",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel",
+   "M. Grace",
+   "J.-F. Leitner"
+  ],
+  "venue": "ICAE 2003 Versailles",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Grace, and Leitner examines ball lightning discharge phenomena fed by an atmospheric maser. The maser-caviton theory proposes that ball lightning is sustained by coherent microwave amplification (maser action) in the atmosphere, creating a stable plasma sphere or caviton that can persist for extended periods, explaining the observed luminosity, motion patterns, and energy content of ball lightning through a self-sustaining electromagnetic resonance mechanism coupled to atmospheric plasma dynamics.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/220/ICAE2HandelBLPaper3 03.pdf"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "221",
+  "folder": "221",
+  "title": "Connection of Coherent and Conventional Piezoelectric Quantum 1/f Noise and the Role of Subharmonics",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel",
+   "H.L. Hartnagel",
+   "K.E. Sia",
+   "D. Wolf"
+  ],
+  "venue": "ICNF'03, Prague",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Hartnagel, Sia, and Wolf investigates the connection between coherent and conventional piezoelectric quantum 1/f noise and examines the role of subharmonics in these phenomena. The research explores how piezoelectric coupling in crystalline materials generates two distinct regimes of quantum 1/f noise (coherent and conventional), and demonstrates that subharmonic frequency components play a crucial role in bridging these regimes, with important implications for optimizing noise performance in piezoelectric sensors, resonators, and acoustic devices.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/221/IcnfPiezoel3'03SubhaPapdFF.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "222",
+  "folder": "222",
+  "title": "Physical Derivation of the Coherent Gravidynamic Quantum 1/f Effect",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel",
+   "G.L. Witt"
+  ],
+  "venue": "ibid., pp. 55-58.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Witt presents a physical derivation of the coherent gravidynamic quantum 1/f effect. The work develops a theoretical framework showing that gravitational interactions at the quantum level contribute to 1/f noise through a coherent mechanism, potentially providing a fundamental connection between gravitational physics and low-frequency noise phenomena in physical systems, with implications for gravitational wave detection and tests of quantum gravity theories.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/222/Icnf03GravidynDerivPapercFF.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "223",
+  "folder": "223",
+  "title": "Quantum 1/f Noise in GaN/AlGaN HEFTs and Other Nanodevices",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel",
+   "S. Lin",
+   "U.K. Mishra",
+   "L. Shen"
+  ],
+  "venue": "ICNF'03, Prague",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Lin, Mishra, and Shen examines quantum 1/f noise in GaN/AlGaN High Electron Mobility Field Effect Transistors (HEFTs) and other nanodevices. The research analyzes the fundamental quantum mechanical sources of low-frequency 1/f noise in gallium nitride based heterostructures, which are critical for high-power, high-frequency electronics and RF applications, providing theoretical predictions and guidance for optimizing device design to minimize noise and improve performance in communications, radar, and power electronics systems.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/223/ICNFQ1 fMeasPaper3'03aFF.pdf"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "224",
+  "folder": "224",
+  "title": "Quantum Theory of 1/f Noise in Irradiated Semiconductor Samples and Devices",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "pp. 259-264, ibid.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper presents a quantum theory of 1/f noise in irradiated semiconductor samples and devices. Handel investigates how radiation-induced defects and modifications to the crystal lattice structure affect the quantum mechanical mechanisms generating 1/f noise, with implications for understanding radiation hardening effects, designing radiation-tolerant electronics for space applications, and potentially using controlled irradiation to engineer improved noise characteristics in semiconductor devices and sensors.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/224/Icnf'03Irrad3'03PapeFF.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "225",
+  "folder": "225",
+  "title": "Thermal Fluctuations in the Speed of Linear Biological Motors",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel",
+   "R. Tetzlaff"
+  ],
+  "venue": "ICNF'03, Prague",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Tetzlaff analyzes thermal fluctuations in the speed of linear biological motors. The work applies quantum 1/f noise theory and thermal fluctuation analysis to molecular motors such as kinesin and myosin that transport cargo along cytoskeletal filaments, examining how fundamental noise sources limit the speed regulation and efficiency of these nanoscale biological machines, with implications for understanding cellular transport mechanisms and designing biomimetic nanomechanical systems.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/225/Icnf'03DNAMotorPaperbFF.pdf"
+   }
+  ],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "226",
+  "folder": "226",
+  "title": "1/f Noise Measurement and Theory in GaN HEFTs, Other Devices and Systems",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel",
+   "S. Lin"
+  ],
+  "venue": "WOCSDICE 2003",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Lin presents 1/f noise measurement and theory in GaN HEFTs (High Electron Mobility Field Effect Transistors) and extends to other devices and systems. The research combines experimental noise measurements with quantum theoretical predictions for gallium nitride based transistors, providing a comprehensive analysis of low-frequency noise sources and their impact on device performance, reliability, and system-level applications in wireless communications, power amplifiers, and high-frequency circuits.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/226/Wocsdice3'03Q1 fNoiseMeasAb.pdf"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "227",
+  "folder": "227_",
+  "title": "Investigation Of The Quantum 1/f Effect And Of Other Fluctuations In The Radiation-Hardening of Multiple-Satellite Systems",
+  "year": 2003,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Final Technical Report Submitted to the Air Force Office of Scientific Research, Grant No. F49620-00-1-0306, February 14, 2003.",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "228",
+  "folder": "228",
+  "title": "Fractal Dimension of Quantum 1/f Noise Samples",
+  "year": 2004,
+  "authors": [
+   "P.H. Handel",
+   "X. Hu",
+   "T.F. George",
+   "L. Nánai"
+  ],
+  "venue": "J. Chaos, Solitons & Fractals, 23, 1-4, (2004).",
+  "doi": "",
+  "url": "",
+  "summary": "",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/228/FractalDimQ1:fTom.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "229",
+  "folder": "229",
+  "title": "Quantum 1/f Noise Modification of the Characteristic Functional of Thermal Noise",
+  "year": 2004,
+  "authors": [
+   "P.H. Handel",
+   "T.F. George"
+  ],
+  "venue": "Zeitschrift für Physik (2004)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and George examines the quantum 1/f noise modification of the characteristic functional of thermal noise. The work analyzes how quantum mechanical 1/f noise effects modify the statistical properties of thermal (Johnson-Nyquist) noise, developing a comprehensive theoretical framework using characteristic functionals to describe the combined effects of thermal fluctuations and quantum 1/f noise in resistive elements and electronic components at finite temperatures.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/229/Characteristic functional.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "230",
+  "folder": "230",
+  "title": "Quantum 1/F Noise In Resonant Biochemical Piezoelectric and MEMS Sensors",
+  "year": 2005,
+  "authors": [
+   "P.H. Handel",
+   "A.G. Tournier",
+   "B. Henning"
+  ],
+  "venue": "IEEE Trans. on Ultrasonics, Ferroelectrics, and Frequency Control 52, 1461-1467 (2005)",
+  "doi": "",
+  "url": "",
+  "summary": "This IEEE Transactions paper by Handel, Tournier, and Henning investigates the quantum 1/f effect in resonant biochemical piezoelectric and MEMS (Micro-Electro-Mechanical Systems) sensors. The research analyzes fundamental quantum noise limits in miniaturized resonant sensors used for detecting biological molecules and chemical species, showing how piezoelectric coupling and quantum 1/f noise establish ultimate sensitivity bounds for mass detection, providing design guidelines for optimizing biochemical MEMS sensors for medical diagnostics, environmental monitoring, and biosecurity applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/230/IEEEQ1BiochemPiezoelMEMS.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "232",
+  "folder": "232",
+  "title": "GaN HEMT Geometry and Piezoelectric Quantum 1/f Noise",
+  "year": 2004,
+  "authors": [
+   "P.H. Handel",
+   "H.L. Hartnagel",
+   "K.E. Sia",
+   "U.K. Mishra",
+   "R. York"
+  ],
+  "venue": "WOCSDICE 2004",
+  "doi": "",
+  "url": "",
+  "summary": "This WOCSDICE 2004 paper by Handel, Hartnagel, Sia, Mishra, and York examines GaN HEMT geometry and piezoelectric quantum 1/f noise. The research investigates how the physical geometry and structural design of gallium nitride High Electron Mobility Transistors affect piezoelectric-induced quantum 1/f noise, providing insights for optimizing device layout, channel dimensions, and heterostructure configurations to minimize noise while maintaining high-frequency performance in GaN-based RF and power electronics applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/232/WocsdiceHandelSmolGaNPaper2.pdf"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "233",
+  "folder": "233",
+  "title": "1/f Frequency Fluctuations And Phase Noise In MEMS Resonators",
+  "year": 2004,
+  "authors": [
+   "P.H. Handel",
+   "B. Henning"
+  ],
+  "venue": "WOCSDICE 2004",
+  "doi": "",
+  "url": "",
+  "summary": "This WOCSDICE 2004 paper by Handel and Henning addresses 1/f frequency fluctuations and phase noise in MEMS (Micro-Electro-Mechanical Systems) resonators. The work analyzes the quantum and classical sources of frequency instability and phase noise in miniaturized mechanical resonators used as frequency references and timing elements, examining how fundamental 1/f noise processes limit the stability and accuracy of MEMS oscillators, with implications for timing applications, inertial sensors, and RF communication systems.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/233/WocsdiceHandelSmolPap1Mems.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "234",
+  "folder": "234",
+  "title": "Motion of a BL Discharge Fed by an Atmospheric Maser",
+  "year": 2004,
+  "authors": [
+   "P.H. Handel",
+   "G.A. Carlson",
+   "M. Grace",
+   "J.F. Leitner"
+  ],
+  "venue": "8th Int. Symposium on Ball Lightning, Taiwan (2004)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Carlson, Grace, and Leitner examines the motion of ball lightning discharge fed by an atmospheric maser, presented at the 8th International Symposium on Ball Lightning in Taiwan. The research develops the maser-caviton theory to explain observed ball lightning trajectories and motion patterns, proposing that electromagnetic phase gradients and momentum transfer from the atmospheric maser drive ball lightning movement, accounting for its ability to pass through windows, move against wind, and exhibit unusual hovering or erratic flight behavior.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/234/ISBL'04FinPaper1Motion.pdf"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "235",
+  "folder": "235",
+  "title": "Electrostatic Ponderomotive Forces Cause Explosive Ball Lightning Damages",
+  "year": 2004,
+  "authors": [
+   "P.H. Handel",
+   "G.A. Carlson",
+   "M. Grace",
+   "J.F. Leitner"
+  ],
+  "venue": "8th Int. Symposium on Ball Lightning, Taiwan (2004)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Carlson, Grace, and Leitner examines electrostatic ponderomotive forces as the cause of explosive ball lightning damages. The research proposes that intense electrostatic forces generated by charge separation in the ball lightning plasma structure can produce powerful mechanical effects on nearby objects, explaining observed cases where ball lightning causes explosive damage to buildings, equipment, or materials through electromagnetic pressure and sudden energy release rather than thermal effects alone.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/235/Isbl'04FinPaper2Ponderomoti.pdf"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "236",
+  "folder": "236",
+  "title": "Quantum 1/f Effect Based on Quantum Information Theory",
+  "year": 2005,
+  "authors": [],
+  "venue": "",
+  "doi": "",
+  "url": "",
+  "summary": "This invited paper by George and Handel presents a quantum 1/f effect formulation based on quantum information theory, presented at ICSSUR Besancon 2005. The work bridges concepts from quantum information science with fundamental noise theory, showing how information-theoretic principles such as entropy, entanglement, and quantum measurement can provide new insights into the origins and characteristics of 1/f noise, with implications for quantum computing, quantum communications, and fundamental physics.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/236/ICSSUR'05Abstract2Ge#10AB3F.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "237",
+  "folder": "237",
+  "title": "Quantum 1/f Noise and Quantum 1/f Phase Noise Related to the Uncertainty Relations",
+  "year": 2005,
+  "authors": [
+   "A.G. Tournier",
+   "P.H. Handel"
+  ],
+  "venue": "ICSSUR 2005, Besancon",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Tournier and Handel examines quantum 1/f noise and quantum 1/f phase noise in relation to the uncertainty relations, presented at ICSSUR 2005. The research demonstrates fundamental connections between Heisenberg's uncertainty principle and the existence of 1/f noise in physical systems, showing that quantum mechanical constraints on simultaneous measurements of conjugate variables establish lower bounds on phase noise and frequency fluctuations in oscillators, sensors, and quantum devices.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/237/ICSSUR'05Abstract1Handel do.pdf"
+   }
+  ],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "238",
+  "folder": "238",
+  "title": "1/f Noise in GaN/AlGaN HFET Based Oscillators",
+  "year": 2005,
+  "authors": [
+   "P.H. Handel",
+   "A.G. Tournier",
+   "H.L. Hartnagel",
+   "U.K. Mishra",
+   "R. York"
+  ],
+  "venue": "Cardiff University Press (2005)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Tournier, Hartnagel, Mishra, and York investigates 1/f noise in GaN/AlGaN HFET based oscillators. The research analyzes how low-frequency 1/f noise in gallium nitride transistors upconverts to phase noise in oscillator circuits, affecting the spectral purity and stability of RF signal sources built with GaN technology, providing design guidelines for minimizing phase noise in GaN-based voltage-controlled oscillators, frequency synthesizers, and local oscillators for radar and communications systems.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/238/Wocsdice05PaperF.doc"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "239",
+  "folder": "239",
+  "title": "Quantum 1/f Phase Noise in GaN/AlGaN HFET Based Oscillators",
+  "year": 2005,
+  "authors": [
+   "P.H. Handel",
+   "A.G. Tournier",
+   "H.L. Hartnagel",
+   "U.K. Mishra",
+   "R. York"
+  ],
+  "venue": "Cardiff University Press (2005)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Tournier, Hartnagel, Mishra, and York examines quantum 1/f phase noise in GaN/AlGaN HFET based oscillators. The work provides a quantum mechanical analysis of phase noise generation in gallium nitride transistor-based oscillators, explaining how fundamental quantum 1/f noise processes in the semiconductor heterostructure translate into close-in phase noise sidebands around the carrier frequency, with implications for synthesizer jitter, receiver sensitivity, and system performance in wireless infrastructure and military electronics.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/239/Wocsdice05Paper2_doc.pdf"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "240",
+  "folder": "240",
+  "title": "General Instability of Clouds with Respect to Formation of Horizontal Space Charge Layers (Invited)",
+  "year": 2005,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "2005 Joint Assembly, New Orleans",
+  "doi": "",
+  "url": "",
+  "summary": "This invited paper by Handel, presented at the 2005 Joint Assembly in New Orleans, demonstrates the general instability of clouds with respect to formation of horizontal space charge layers. The research shows that atmospheric clouds are fundamentally unstable and will spontaneously develop stratified regions of separated electrical charge, providing the physical mechanism underlying thunderstorm electrification through the polarization catastrophe process and explaining the layered electrical structure observed in storm clouds preceding lightning discharges.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/240/AGUKikuchiHandelInstabJPG.doc"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "241",
+  "folder": "241",
+  "title": "Derivation of the Motion of Ball Lightning in the Maser-Soliton Theory (Invited)",
+  "year": 2005,
+  "authors": [
+   "P.H. Handel",
+   "G. Carlson"
+  ],
+  "venue": "2005 AGU Joint Assembly, New Orleans",
+  "doi": "",
+  "url": "",
+  "summary": "This invited paper by Handel and Carlson, presented at the 2005 AGU Joint Assembly, derives the motion of ball lightning in the maser-soliton theory. The research develops mathematical equations describing ball lightning trajectories based on the coupling between atmospheric maser radiation and plasma soliton dynamics, explaining observed motion patterns including hovering, controlled movement, passing through narrow openings, and trajectory changes in response to electromagnetic field gradients and atmospheric conditions.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/241/AGUHandelKikuchiAbstr2BLMot.doc"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "242",
+  "folder": "242",
+  "title": "Nanoscale Engineering for Reducing Phase Noise in Electronic Devices (Invited)",
+  "year": 2005,
+  "authors": [
+   "P.H. Handel",
+   "A.G. Tournier"
+  ],
+  "venue": "Proceedings of the IEEE 93, 1784-1814 (2005)",
+  "doi": "10.1109/JPROC.2005.855451",
+  "url": "",
+  "summary": "This highly-cited invited paper by Handel and Tournier, published in Proceedings of the IEEE, addresses nanoscale engineering for reducing phase noise in electronic devices. The comprehensive review examines design principles and fabrication techniques for minimizing phase noise in nanoscale transistors, oscillators, and integrated circuits through quantum 1/f noise optimization, discussing material selection, device geometry, doping profiles, and circuit architectures that exploit quantum effects to achieve superior frequency stability in communications, timing, and sensing applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/242/NanoscaleEngrg10'05PIREHandel.pdf"
+   }
+  ],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "243",
+  "folder": "243",
+  "title": "Quantum 1/f Effect Based on Quantum Information Theory",
+  "year": 2006,
+  "authors": [
+   "T.F. George",
+   "P.H. Handel"
+  ],
+  "venue": "International J. of Modern Physics B, Vol. 20, 1343-1362 (2006)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by George and Handel, published in International Journal of Modern Physics B, develops the quantum 1/f effect based on quantum information theory. The work establishes rigorous connections between information-theoretic quantities such as von Neumann entropy, mutual information, and quantum entanglement, and the fundamental origins of 1/f noise in physical systems, providing a new theoretical framework that unifies quantum measurement theory, decoherence processes, and low-frequency noise phenomena in quantum and classical devices.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/243/IcssurIJMPBHandelGeorgePaper.doc"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "244",
+  "folder": "244",
+  "title": "Quantum 1/f Noise and Quantum 1/f Phase Noise Related to the Uncertainty Relations",
+  "year": 2006,
+  "authors": [
+   "A.G. Tournier",
+   "P.H. Handel"
+  ],
+  "venue": "Int. J. of Modern Physics B, Vol. 20 (2006)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Tournier and Handel, published in International Journal of Modern Physics B, explores quantum 1/f noise and quantum 1/f phase noise in relation to the uncertainty relations. The research demonstrates that the fundamental uncertainty relations of quantum mechanics impose fundamental limits on achievable noise performance in electronic devices and sensors, showing that phase noise and frequency instability have irreducible quantum mechanical contributions that cannot be eliminated through improved engineering but establish ultimate bounds on measurement precision.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/244/IcssurJOBPaper2TournierFin.doc"
+   }
+  ],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "245",
+  "folder": "245",
+  "title": "Quantum 1/f and Classical Phase Noise in Resonant Bio-Chemical MEMS Sensors",
+  "year": 2005,
+  "authors": [
+   "P.H. Handel",
+   "A.G. Tournier"
+  ],
+  "venue": "2005 Joint IEEE Int. Frequency Control Symp.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Tournier, presented at the 2005 Joint IEEE International Frequency Control Symposium, examines quantum 1/f and classical phase noise in resonant bio-chemical MEMS sensors. The work analyzes both fundamental quantum noise sources and classical technical noise in microelectromechanical resonant sensors designed to detect biological molecules and chemical agents through mass loading or surface binding effects, providing comprehensive noise models for optimizing detection sensitivity, selectivity, and limit-of-detection in biomedical and environmental monitoring applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/245/FreqFinVancouver10'05PapPID134774 1.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "246",
+  "folder": "246",
+  "title": "Maser Caviton Ball Lightning Interaction Spiking with Cold Emission",
+  "year": 2006,
+  "authors": [
+   "P.H. Handel",
+   "G.A. Carlson",
+   "J.-F. Leitner"
+  ],
+  "venue": "9th Int. Symp. on Ball Lightning, Eindhoven (2006)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Carlson, and Leitner examines maser caviton ball lightning interaction spiking with cold emission, presented at the 9th International Symposium on Ball Lightning in Eindhoven. The research analyzes rapid energy fluctuations (spiking) in ball lightning resulting from nonlinear interactions between the atmospheric maser and plasma caviton, and explains observed cold electron emission from ball lightning surfaces through field emission mechanisms driven by intense electromagnetic fields at the plasma boundary.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/246/ISBL4'06MaserCavitonSpikingPaperF.doc"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "247",
+  "folder": "247",
+  "title": "Rise Time of Maser-Caviton Ball Lightning Energy Spikes",
+  "year": 2006,
+  "authors": [
+   "P.H. Handel",
+   "G.A. Carlson"
+  ],
+  "venue": "Proc. 9th Int. Symp. on Ball Lightning (ISBL'06), Aug. 16-18,Eindhoven Univ. of Technology Press 2006, pp. 81-88, Eindhoven, the Netherlands, Ed. G.C. Dijkhuis, D.K. Callebaut and M. Lu.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Carlson examines the rise time of maser-caviton ball lightning energy spikes, presented at the 9th International Symposium on Ball Lightning. The research calculates the temporal characteristics of energy pulses generated during ball lightning spiking events, showing that the coupling dynamics between atmospheric maser oscillations and plasma caviton resonances produce rapid energy fluctuations with characteristic rise times that match observed electromagnetic pulse signatures associated with ball lightning, explaining the electrical disturbances and equipment damage sometimes reported.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/247/ISBL4'06BLMaserSpikeRiseTimePaperF.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "248",
+  "folder": "248",
+  "title": "Phase Shifts Considered as the Cause of the Motion of Ball Lightning",
+  "year": 2006,
+  "authors": [
+   "P.H. Handel. G.A. Carlson",
+   "J.-F. Leitner"
+  ],
+  "venue": "Proc. 2nd Int. Symp. On Unconventional Plasmas (ISUP-06), Aug. 14-16, Eindhoven, The Netherlands, Ed. D.K. Callebaut , G.C. Dijkhuis and H. Kikuchi (2006), pp. 79-84.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Carlson, and Leitner examines phase shifts as the cause of ball lightning motion, presented at the 2nd International Symposium on Unconventional Plasmas. The work proposes that spatial gradients in the electromagnetic phase of the atmospheric maser radiation drive ball lightning movement through momentum transfer and radiation pressure effects, explaining why ball lightning can exhibit controlled motion, hover in place, or move in directions independent of air currents based on the local electromagnetic field configuration.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/248/IsupPaper2Motion.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "249",
+  "folder": "249",
+  "title": "Spontaneous Formation of Horizontal Space Charge Layers in Clouds",
+  "year": 2006,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Proc. 2th Int. Symp. On Unconventional Plasmas (ISUP-06), Aug. 14-16, Eindhoven, The Netherlands, Ed. D.K. Callebaut , G.C. Dijkhuis and H. Kikuchi (2006), pp. 69-78.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel examines spontaneous formation of horizontal space charge layers in clouds, presented at the 2nd International Symposium on Unconventional Plasmas. The research demonstrates through theoretical analysis that cloud structures containing ice crystals and water droplets are inherently unstable and will spontaneously develop multiple horizontal regions of charge separation through the polarization catastrophe mechanism, providing the foundational physics for understanding thunderstorm electrification without requiring pre-existing charge separation or external electric fields.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/249/IsupInstaA4PapF.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "250",
+  "folder": "250",
+  "title": "Observation of Maser Emission in Planetary Atmospheric Plasma",
+  "year": 2006,
+  "authors": [
+   "G.A. Carlson",
+   "P.H. Handel"
+  ],
+  "venue": "Proc. 2th Int. Symp. On Unconventional Plasmas (ISUP-06), Aug. 14-16, Eindhoven, The Netherlands, Ed. D.K. Callebaut , G.C. Dijkhuis and H. Kikuchi (2006).",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Carlson and Handel discusses observation of maser emission in planetary atmospheric plasma, presented at the 2nd International Symposium on Unconventional Plasmas. The work presents evidence for naturally-occurring maser (microwave amplification by stimulated emission of radiation) activity in planetary atmospheres including Earth, potentially explaining various electromagnetic phenomena such as radio emissions from Jupiter and Saturn, atmospheric glow discharges, and providing observational support for the maser-caviton theory of ball lightning.",
+  "files": [
+   {
+    "label": "Slides",
+    "path": "Papers/250/Isup'06PlanetMaserEmissViewgr.ppt"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "251",
+  "folder": "251",
+  "title": "Quantum 1/f Noise in Thz Detectors and Generators",
+  "year": 2006,
+  "authors": [
+   "P.H. Handel",
+   "A.M. Hall"
+  ],
+  "venue": "subm. to Internatl J.of High Speed Electronics and Systems” (2006).",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Hall examines quantum 1/f noise in THz detectors and generators, submitted to International Journal of High Speed Electronics and Systems in 2006. The research analyzes fundamental noise limitations in terahertz frequency devices including quantum cascade lasers, Schottky diode mixers, and bolometric detectors, showing how quantum 1/f noise affects sensitivity, noise equivalent power, and frequency stability in the technologically important terahertz gap between microwave and infrared regions for imaging, spectroscopy, and communications applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/251/IJHSES4'07FHandelPaper.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "252",
+  "folder": "252",
+  "title": "Noise in THz Detectors and Generators",
+  "year": 2006,
+  "authors": [
+   "P.H. Handel",
+   "A.M. Hall",
+   "A.G. Tournier"
+  ],
+  "venue": "Proc. 2006 SPIE Defense and Security Symp, April 17-21,2006, Orlando/Kissimee, FL, pp. 1-12; published 9/2006)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Hall, and Tournier discusses noise in THz detectors and generators, presented at the 2006 SPIE Defense and Security Symposium. The work provides comprehensive analysis of noise sources including quantum 1/f noise, thermal noise, generation-recombination noise, and technical noise in terahertz devices used for security screening, standoff chemical detection, biomedical imaging, and wireless communications, offering design guidelines for achieving optimal noise performance in emerging terahertz technologies for defense and commercial applications.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/252/SPIE4'06InvPaper.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "253",
+  "folder": "253",
+  "title": "Quantum 1/f Noise in Spectral Sensors, Detectors, Mixers and Oscillators",
+  "year": 2006,
+  "authors": [
+   "P.H. Handel",
+   "A.M. Hall"
+  ],
+  "venue": "Proc. Internatl. Symp. on Spectral Sensing Research, D. Woolard, Editor, Bar Harbor, ME, May 29 – June 2, pp. 214-215 (2006).",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Hall examines quantum 1/f noise in spectral sensors, detectors, mixers and oscillators, presented at the International Symposium on Spectral Sensing Research in Bar Harbor. The research analyzes how fundamental quantum 1/f noise affects performance across multiple device types used in spectroscopic systems, including infrared detectors for chemical identification, frequency mixers for heterodyne detection, and local oscillators providing frequency references, with implications for standoff detection, environmental monitoring, and analytical instrumentation requiring high sensitivity and spectral resolution.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/253/ISSSRBarHarborAbstract.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "254",
+  "folder": "254",
+  "title": "Quantum 1/f Noise in GaN FETs, MODFETs, and their Oscillators' Phase Noise (Invited)",
+  "year": 2007,
+  "authors": [
+   "P.H. Handel",
+   "A.M. Hall",
+   "H. Morkoç"
+  ],
+  "venue": "SPIE Conf. 6473 (2007)",
+  "doi": "",
+  "url": "",
+  "summary": "This invited SPIE paper by Handel, Hall, and Morkoç examines quantum 1/f noise in GaN FETs, MODFETs, and their oscillators' phase noise. The research provides comprehensive analysis of low-frequency noise in gallium nitride field-effect transistors and modulation-doped FETs, and demonstrates how this baseband noise upconverts to phase noise sidebands in oscillator applications, offering theoretical predictions and design strategies for minimizing phase noise in GaN-based RF sources for radar, satellite communications, and high-power microwave systems.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/254/SPIE07FETs12'06Paper.doc"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "255",
+  "folder": "255",
+  "title": "1/f Noise in the Dark Current of GaN QWIPs",
+  "year": 2007,
+  "authors": [
+   "A.M. Hall",
+   "P.H. Handel"
+  ],
+  "venue": "SPIE Conf. 6473 (2007)",
+  "doi": "",
+  "url": "",
+  "summary": "This SPIE paper by Hall and Handel investigates 1/f noise in the dark current of GaN Quantum Well Infrared Photodetectors (QWIPs). The research analyzes low-frequency fluctuations in the leakage current of gallium nitride based infrared detectors, which limits detection sensitivity particularly at low frequencies relevant to imaging and tracking applications, showing how quantum 1/f noise contributions in the dark current establish fundamental noise floors for GaN QWIP focal plane arrays in thermal imaging and night vision systems.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/255/Spie07QWIPs6473-51Handel.pdf"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "256",
+  "folder": "256",
+  "title": "Quantum 1/f Fluctuations in the Wind Flow rate",
+  "year": 2006,
+  "authors": [
+   "P.H. Handel",
+   "Sheng Li",
+   "Thomas F. George"
+  ],
+  "venue": "Subm. to Chaos, Solitons and fractals.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Li, and George examines quantum 1/f fluctuations in wind flow rate, submitted to Chaos, Solitons and Fractals. The work applies quantum 1/f noise theory beyond traditional electronic systems to macroscopic fluid dynamics, investigating whether fundamental quantum fluctuations contribute to observed 1/f spectral characteristics in atmospheric turbulence and wind velocity measurements, with implications for understanding scaling laws in turbulent flows, wind energy forecasting, and the connections between quantum mechanics and classical fluid dynamics.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/256/Wind flow11'24'06.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "257",
+  "folder": "257",
+  "title": "Ball Lightning With Spiking and Cold Emission in the Maser-Caviton Interaction",
+  "year": 2007,
+  "authors": [
+   "P.H. Handel",
+   "G.A. Carlson",
+   "J.-F. Leitner"
+  ],
+  "venue": "2007 AGU General Assembly, Acapulco",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Carlson, and Leitner discusses ball lightning with spiking and cold emission in the maser-caviton interaction, presented at the 2007 American Geophysical Union General Assembly in Acapulco. The research combines analysis of temporal energy fluctuations (spiking behavior) with electron field emission processes in the maser-caviton ball lightning model, explaining observed luminosity variations, electromagnetic pulse generation, and surface discharge phenomena associated with ball lightning encounters with conducting objects or ground.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/257/AGU2'07BLMaserCavitonSpikingPaper.doc"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "258",
+  "folder": "258",
+  "title": "Giant Dipole Moments of Submicron Ice Crystallites Cause Polarization Catastrophe and Sprites (Invited)",
+  "year": 2007,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "2007 AGU General Assembly",
+  "doi": "",
+  "url": "",
+  "summary": "This invited talk by Handel, presented at the 2007 AGU General Assembly, examines giant dipole moments of submicron ice crystallites nucleated on dust particles as the cause of polarization catastrophe and sprites. The research proposes that ice crystals forming on aerosol particles in high-altitude clouds develop enormous electric dipole moments that drive the polarization catastrophe mechanism of thunderstorm electrification and also explains the generation of mesospheric sprites (transient luminous events above thunderstorms) through sudden electromagnetic pulses from lightning discharges.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/258/AGU2'07PolCatInvitedAbstract.doc"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "259",
+  "folder": "259",
+  "title": "Polarization Catastrophe Contributing to Rotation and Tornadic Motion in Cumulo-Nimbus Clouds",
+  "year": 2007,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "2007 AGU General Assembly",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, presented at the 2007 AGU General Assembly, examines polarization catastrophe contributing to rotation and tornadic motion in cumulo-nimbus clouds. The research proposes that electrical charge separation through the polarization catastrophe mechanism generates large-scale electromagnetic forces and torques within thunderstorms that contribute to cloud rotation, mesocyclone development, and tornado formation, suggesting that electrical effects play a more significant role in severe weather dynamics than previously recognized in conventional meteorological theory.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/259/AGU2'07TornadicPolCatAbstract.doc"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "260",
+  "folder": "260",
+  "title": "Quantum 1/f Noise in Bio-Chemical Resonant ZnO Sensors",
+  "year": 2007,
+  "authors": [
+   "J. Sikula",
+   "P.H. Handel",
+   "A.M. Truong"
+  ],
+  "venue": "ICNF 2007, Tokyo",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Sikula, Handel, and Truong examines quantum 1/f noise in bio-chemical resonant ZnO sensors, presented at the 19th International Conference on Noise and Fluctuations in Tokyo. The research analyzes fundamental noise limitations in zinc oxide based resonant sensors designed for detecting biological molecules and chemical species through frequency shifts caused by mass loading or surface binding, showing how quantum 1/f frequency fluctuations establish ultimate sensitivity limits for ZnO nanowire resonators, thin-film bulk acoustic resonators, and surface acoustic wave devices in biosensing applications.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/260/ICNF07HandelSikulaPaperZnO.doc"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "261",
+  "folder": "261",
+  "title": "Quantum 1/f Noise, a new Aspect of Quantum Physics in High-Tech Devices, Sensors, Nanostructures and Systems",
+  "year": 2007,
+  "authors": [
+   "P.H. Handel",
+   "A.M. Truong",
+   "T.F. George",
+   "H Morkoç"
+  ],
+  "venue": "(Invited Paper), 19. Internatl. Conf. on Noise and Fluctuations (ICNF 2007), Tokyo, Japan, Sept. 9-14, 2007, Eds. M. Tacano, Y. Yamamoto, M. Nakao, Publ. American Inst. of Physics (AIP), Melville, NY, Proc. AIP Vol. 922, pp. 425-430 (2007) ISBN 978-0-7354-0432-8, pp.425-430.",
+  "doi": "",
+  "url": "",
+  "summary": "This invited paper by Handel, Truong, George, and Morkoç presents quantum 1/f noise as a new aspect of quantum physics in high-tech devices, sensors, nanostructures and systems, presented at ICNF 2007 in Tokyo. The comprehensive review examines how quantum 1/f noise represents a fundamental quantum mechanical phenomenon with broad technological implications across diverse applications including semiconductor devices, sensors, nanoscale structures, and complex systems, arguing for recognition of quantum 1/f noise as an essential consideration in modern quantum technology development.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/261/ICNF07InvitedFinHandelPaperF.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "262",
+  "folder": "262",
+  "title": "Use of Quantum 1/f Noise Formulas in the Reliability Characterization of Nitride-Based Heterostructures",
+  "year": 2008,
+  "authors": [
+   "P.H. Handel",
+   "H. Morkoç",
+   "A.M. Truong"
+  ],
+  "venue": "SPIE Vol. 6894 (2008)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Morkoç, and Truong discusses use of quantum 1/f noise formulas in the reliability characterization of nitride-based heterostructures, published in SPIE Proceedings on Gallium Nitride Materials and Devices. The research demonstrates how analyzing 1/f noise measurements using quantum noise theory provides insights into defect dynamics, degradation mechanisms, and reliability physics in GaN/AlGaN heterostructure devices, offering non-destructive testing methods for assessing long-term stability and predicting failure modes in high-power electronics and RF amplifiers.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/262/SPIE08MorkoçReliabilityQ1fPaper.doc"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "263",
+  "folder": "263",
+  "title": "Piezoelectric Quantum 1/f Noise in Nitride-Based Heterostructures (Invited)",
+  "year": 2008,
+  "authors": [
+   "P.H. Handel",
+   "H. Morkoç",
+   "Enkee Sia",
+   "A.M. Truong"
+  ],
+  "venue": "SPIE Vol. 6894 (2008)",
+  "doi": "",
+  "url": "",
+  "summary": "This invited SPIE paper by Handel, Morkoç, Sia, and Truong examines piezoelectric quantum 1/f noise in nitride-based heterostructures. The research provides detailed analysis of how piezoelectric coupling in gallium nitride and aluminum gallium nitride heterostructures contributes to quantum 1/f noise through strain-induced polarization fields and phonon interactions, with implications for understanding noise mechanisms in GaN HEMTs, optimizing heterostructure design to minimize noise, and improving performance of GaN-based power amplifiers and RF devices.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/263/SPIE08MorkoçPiezoelectricQ1fPaper.pdf"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "264",
+  "folder": "264",
+  "title": "1/f Noise in Nitride-Based Spintronic Devices",
+  "year": 2008,
+  "authors": [
+   "P.H. Handel",
+   "A.M. Truong"
+  ],
+  "venue": "SPIE Vol. 6894 (2008)",
+  "doi": "",
+  "url": "",
+  "summary": "This SPIE paper by Handel and Truong investigates 1/f noise in nitride-based spintronic devices. The research examines low-frequency noise in gallium nitride based spin-electronic devices that exploit both charge and spin degrees of freedom for magnetic sensing, data storage, and logic applications, analyzing how quantum 1/f noise affects spin injection efficiency, magnetoresistance fluctuations, and read/write performance in GaN-based spin valves, magnetic tunnel junctions, and spin field-effect transistors relevant to next-generation non-volatile memory and quantum information processing.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/264/SPIE08MorkoçSpintronicGaNPaper.doc"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "265",
+  "folder": "265",
+  "title": "Comparison of various gate dielectrics in the performance of AlGaN/GaN HFETS",
+  "year": 2008,
+  "authors": [
+   "Fan",
+   "Qian; Leach",
+   "Jacob H.; Wu",
+   "Mo; Xiao",
+   "Bo; Gu",
+   "Xing; Morkoç",
+   "Hadis; Handel",
+   "Peter H."
+  ],
+  "venue": "in Gallium Nitride Materials and Devices III. Edited by Morkoç, Hadis; Litton, Cole W.; Chyi, Jen-Inn; Nanishi, Yasushi; Yoon, Euijoon. Proceedings of the SPIE, Vol. 6894, 689426 (2008). (<http://www.spie.org>SPIE Homepage), pp.1-7.",
+  "doi": "",
+  "url": "",
+  "summary": "This SPIE paper by Fan, Leach, Wu, Xiao, Gu, Morkoç, and Handel compares various gate dielectrics in the performance of AlGaN/GaN HFETs. The research evaluates different high-k dielectric materials for metal-insulator-semiconductor HFETs, comparing their effects on threshold voltage, transconductance, gate leakage, breakdown voltage, and low-frequency noise, with the goal of optimizing gate stack design for improved power density, efficiency, and reliability in GaN-based power electronics and RF amplifiers.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/265/SpieFanGateDielPerformanceGaNHFETSPaper.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "266",
+  "folder": "266",
+  "title": "Quantum 1/f noise in all-epitaxial metal-semiconductor Diodes",
+  "year": 2008,
+  "authors": [
+   "P. H Handel"
+  ],
+  "venue": "Vol. SPIE Defense & Security 6949-14, Session 3, pp. 1-8, 3/2008.",
+  "doi": "",
+  "url": "",
+  "summary": "This SPIE Defense &amp; Security paper by Handel examines quantum 1/f noise in all-epitaxial metal-semiconductor diodes. The research analyzes low-frequency noise in Schottky barrier diodes fabricated entirely by epitaxial growth techniques without requiring external metal deposition, investigating how quantum 1/f noise mechanisms differ in these structures compared to conventional diodes, with applications to millimeter-wave mixers, detectors, and frequency multipliers where low noise performance is critical for radar and communications systems.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/266/SpieOrlando2'08DiodeArrRefProcFPapHandel.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "267",
+  "folder": "267",
+  "title": "1/f Noise and phase noise in AlGaSb/InAs/AlGaSb double-barrier RTD oscillators",
+  "year": 2008,
+  "authors": [
+   "P. H Handel"
+  ],
+  "venue": "Vol. SPIE Defense & Security 6949-14, Session 3, pp. 1-7, 3/2008.",
+  "doi": "",
+  "url": "",
+  "summary": "This SPIE Defense &amp; Security paper by Handel investigates 1/f noise and phase noise in AlGaSb/InAs/AlGaSb double-barrier resonant tunneling diode (RTD) oscillators. The research examines low-frequency noise sources in antimonide-based RTD structures and how this noise converts to phase noise in RTD-based terahertz oscillators, analyzing quantum 1/f contributions and providing design strategies for minimizing phase noise in compact solid-state terahertz sources for imaging, spectroscopy, and high-speed wireless communications applications.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/267/SpieOrlando2'08RTDArrRefProcFPaperHandel.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "268",
+  "folder": "268",
+  "title": "Quantum 1/f Biochemical Detection Limits in THz Signatures Revealed by STM Currents",
+  "year": 2008,
+  "authors": [
+   "A.M. Truong",
+   "P.H. Handel",
+   "P. Fraundorf"
+  ],
+  "venue": "IEEE Sensors 8, 1020-1027 (2008)",
+  "doi": "",
+  "url": "",
+  "summary": "This IEEE Sensors paper by Truong, Handel, and Fraundorf examines quantum 1/f biochemical detection limits in THz signatures revealed by scanning tunneling microscopy currents. The research investigates using scanning tunneling microscope (STM) tunnel currents to detect terahertz vibrational signatures of biological molecules, analyzing how quantum 1/f noise in the tunneling current establishes fundamental detection limits for identifying biomolecules through their characteristic THz absorption fingerprints, with applications to single-molecule detection, protein identification, and nanoscale biosensing.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/268/IeeeSensorsSTMPaperGalley4'08Proof.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "269",
+  "folder": "269",
+  "title": "Understanding the Motion of Ball Lightning",
+  "year": 2008,
+  "authors": [
+   "P.H. Handel",
+   "G.A. Carlson",
+   "J.F. Leitner"
+  ],
+  "venue": "Int. J. of Unconventional Electromagnetics and Plasmas, Vol 1 (1) (2008)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Carlson, and Leitner, published in International Journal of Unconventional Electromagnetics and Plasmas, focuses on understanding the motion of ball lightning. The work synthesizes theoretical developments in the maser-caviton model to explain observed ball lightning trajectories, including translational motion, hovering behavior, passing through barriers, and interaction with electromagnetic fields, providing a unified framework for understanding ball lightning kinematics based on electromagnetic momentum transfer and plasma soliton dynamics.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/269/IsupPaper2MotionCorrFin.doc"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "270",
+  "folder": "270",
+  "title": "1/f Noise Inside a Faraday Cage",
+  "year": 2009,
+  "authors": [
+   "P.H. Handel",
+   "T.F. George"
+  ],
+  "venue": "Proc. 20th Int. Conf. on Noise and Fluctuations (2009)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and George examines 1/f noise inside a Faraday cage, presented at the 20th International Conference on Noise and Fluctuations. The research investigates whether electromagnetic shielding affects quantum 1/f noise measurements, showing that while Faraday cages block external electromagnetic interference, they cannot eliminate fundamental quantum 1/f noise originating from intrinsic quantum mechanical processes within shielded devices, with implications for understanding the distinction between technical and fundamental noise sources in precision measurements.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/270/ICNF09FaradayPaperF.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "271",
+  "folder": "271",
+  "title": "Use of Ball Lightning for THz Stand-off Detection of Bio-chemical Agents",
+  "year": 2008,
+  "authors": [
+   "Peter H. Handel"
+  ],
+  "venue": "4pp. (Accepted - Awaiting Publication) Intl. Symposium on Spectral Sensing Research, Stevens Inst. of Technology, Hoboken, NJ, 6/23-27/08",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel discusses use of ball lightning for THz stand-off detection of bio-chemical agents, presented at the International Symposium on Spectral Sensing Research at Stevens Institute of Technology. The research proposes that controlled or naturally-occurring ball lightning could serve as a coherent terahertz radiation source for remote detection of chemical and biological agents through their characteristic THz absorption signatures, exploring the potential application of atmospheric plasma phenomena to homeland security and defense sensing applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/271/Isssr08BLTHzStdOffDetSpikColdEmViewgr.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "271b",
+  "folder": "271b",
+  "title": "Use of Ball Lightning for THz Stand-off Detection of Bio-chemical Agents",
+  "year": 2008,
+  "authors": [
+   "Peter H. Handel"
+  ],
+  "venue": "Interaction 4pp.. (Accepted - Published) Intl. Symposium on Spectral Sensing Research, Stevens Inst. of Technology, Hoboken, NJ, 6/23-27/08",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel examines ball lightning with spiking and cold emission in the maser-caviton interaction, presented at the International Symposium on Spectral Sensing Research. The work analyzes rapid energy fluctuations (spiking) and electron field emission from ball lightning in the context of the maser-caviton model, discussing how these phenomena produce electromagnetic signatures that could potentially be detected and characterized using spectroscopic techniques for understanding and predicting ball lightning behavior.",
+  "files": [
+   {
+    "label": "Slides",
+    "path": "Papers/271b/Isssr08BLTHzStdOffDetSpikColdEmViewgrcopy1.ppt"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "271c",
+  "folder": "271c",
+  "title": "Use of Ball Lightning for THz Stand-off Detection of Bio-chemical Agents",
+  "year": 2008,
+  "authors": [
+   "Peter H. Handel"
+  ],
+  "venue": "4pp. (Accepted - Published) All in Proc. Intl. Symposium on Spectral Sensing Research, Stevens Inst. of Technology, Hoboken, NJ, 6/23-27/2008.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel discusses emulation of ball lightning for THz stand-off detection of bio-chemical agents, presented at the International Symposium on Spectral Sensing Research. The research explores laboratory generation of ball lightning-like plasma structures to create controllable terahertz radiation sources for standoff chemical and biological detection, investigating plasma discharge conditions, maser cavity configurations, and emission characteristics needed to replicate ball lightning's coherent electromagnetic properties for practical sensing applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/271c/Isssr08BLEmulationForThz.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "272",
+  "folder": "272",
+  "title": "Piezoelectric Quantum 1/f Noise in AlGaN HFETs and Reliability",
+  "year": 2009,
+  "authors": [
+   "P.H. Handel",
+   "H. Morkoç"
+  ],
+  "venue": "SPIE Vol. 7216 (2009)",
+  "doi": "",
+  "url": "",
+  "summary": "This SPIE paper by Handel and Morkoç examines piezoelectric quantum 1/f noise in AlGaN HFETs and reliability. The research investigates how piezoelectric-induced quantum 1/f noise correlates with reliability and degradation in aluminum gallium nitride high electron mobility transistors, showing that low-frequency noise measurements can serve as early indicators of defect formation, trap generation, and impending failure, providing non-destructive diagnostic tools for assessing device quality and predicting long-term reliability in GaN-based power amplifiers and switches.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/272/SPIEPW09MorkoçPiezoFetQ1fPaperFFF.pdf"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "272b",
+  "folder": "272b",
+  "title": "Piezoelectric Quantum 1/f Noise in AlGaN HFETs and Reliability",
+  "year": 2009,
+  "authors": [
+   "P. H. Handel",
+   "H. Morkoç"
+  ],
+  "venue": "in Gallium Nitride Materials and Devices IV, edited by Hadis Morkoç, Cole W. Litton, Jen-Inn Chyi, Yasushi Nanishi, Joachim Piprek, Euijoon Yoon, Proceedings of SPIE Vol. 7216 (SPIE, Bellingham, WA 2009) #72160R.",
+  "doi": "",
+  "url": "",
+  "summary": "This SPIE paper by Handel and Morkoç examines piezoelectric quantum 1/f noise in AlGaN HFETs and reliability. The research investigates the relationship between piezoelectric-induced quantum 1/f noise and device reliability in aluminum gallium nitride heterostructure field-effect transistors, demonstrating that noise analysis provides insights into degradation mechanisms, defect dynamics, and failure modes, enabling reliability prediction and quality assessment for GaN-based RF and power electronic devices in demanding military and commercial applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/272b/SPIEPW09MorkoçPiezoFetQ1fPaperFFF.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "273",
+  "folder": "273",
+  "title": "Noise Limitations of FET-Based Biochemical Sensors",
+  "year": 2009,
+  "authors": [
+   "P.H. Handel",
+   "A.M. Truong"
+  ],
+  "venue": "ICNF 2009",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Truong examines noise limitations of FET-based biochemical sensors, presented at ICNF 2009. The research analyzes how various noise sources including quantum 1/f noise, thermal noise, and flicker noise in field-effect transistor based biosensors limit detection sensitivity for biomolecules, providing theoretical framework for predicting minimum detectable concentrations and designing optimized FET sensor geometries and surface functionalization strategies for label-free electronic detection of proteins, DNA, and small molecules in medical diagnostics.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/273/ICNF09DdsFetBiodetectorPaper[1]aF.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "274",
+  "folder": "274",
+  "title": "1/f Performance Limits of Scanning Tunneling Microscopes",
+  "year": 2009,
+  "authors": [
+   "A.M. Truong",
+   "P.H. Handel"
+  ],
+  "venue": "ICNF 2009",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Truong and Handel examines 1/f performance limits of scanning tunneling microscopes, presented at ICNF 2009. The research analyzes how quantum 1/f noise in the tunneling current between STM tip and sample establishes fundamental limits on imaging resolution, spectroscopic sensitivity, and minimum detectable signal for atomic-scale measurements, with implications for understanding achievable performance in scanning probe microscopy, single-atom manipulation, and nanoscale characterization of electronic and structural properties.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/274/ICNF09StmFHandelTruongFin2 copy.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "275",
+  "folder": "275",
+  "title": "1/f Noise Inside a Faraday Cage",
+  "year": 2009,
+  "authors": [
+   "P. H. Handel",
+   "T. F. George"
+  ],
+  "venue": "Proc 20th Intl. Conf. on Noise and Fluctuations, M. Macucci and G. Basso Eds., ICNF’09, ISBN 978-07354-0665-0; ISSN 0094-243X, pp. 491-494.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and George examines 1/f noise inside a Faraday cage, presented at ICNF 2009. The research investigates whether electromagnetic shielding eliminates or reduces quantum 1/f noise, demonstrating that Faraday cage shielding blocks external electromagnetic interference but cannot suppress fundamental quantum 1/f noise arising from intrinsic quantum processes in materials and devices, clarifying the distinction between technical environmental noise and irreducible quantum mechanical noise contributions in shielded measurement systems.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/275/ICNF09FaradayPaperF.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "276",
+  "folder": "276",
+  "title": "Low-Frequency Noise Characteristics of InGaAs/InAlAs Heterostructures",
+  "year": 2009,
+  "authors": [
+   "J. Pavelka",
+   "N. Tanuma",
+   "M. Tacano",
+   "J. Šikula",
+   "P.H. Handel"
+  ],
+  "venue": "in AIP Conf. Proceedings #1129, “Noise and Fluctuations” Proc 20th Intl. Conf. on Noise and Fluctuations, M. Macucci and G. Basso Eds., ICNF’09, ISBN 978-07354-0665-0; ISSN 0094-243X, pp. 183-186.",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Pavelka, Tanuma, Tacano, Šikula, and Handel examines low-frequency noise characteristics of InGaAs/InAlAs heterostructures, presented at ICNF 2009. The research investigates 1/f noise in indium-based III-V semiconductor heterostructures used for high-speed electronics and infrared detectors, analyzing contributions from various noise mechanisms including quantum 1/f effects, carrier number fluctuations, and mobility fluctuations, with implications for optimizing material quality and device design for low-noise high-electron-mobility transistors and photodetectors.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/276/InAlAsPaper.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "277",
+  "folder": "277",
+  "title": "Analytical Calculation of the Quantum 1/f Coherence Parameter for HFETs",
+  "year": 2010,
+  "authors": [
+   "P. H. Handel",
+   "T. S. Sherif"
+  ],
+  "venue": "SPIE-PW’10 Proceedings Paper 7602-22 of Conference 7602",
+  "doi": "",
+  "url": "",
+  "summary": "This SPIE-PW paper by Handel and Sherif presents analytical calculation of the quantum 1/f coherence parameter for HFETs. The research develops mathematical formulas for quantifying the coherence length and coherence parameter that characterize the transition between coherent and conventional quantum 1/f noise regimes in heterostructure field-effect transistors, providing theoretical tools for predicting noise behavior as a function of device geometry, temperature, and bias conditions in advanced semiconductor devices.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/277/SPIE'10CoherenceParamCalculPaperTaher.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "278",
+  "folder": "278",
+  "title": "Quantum 1/f noise theory and experiment in QWIPs",
+  "year": 2010,
+  "authors": [
+   "A. M. Truong",
+   "P. H. Handel"
+  ],
+  "venue": "SPIE-PW’10 Proceedings, Paper 7602-20 of Conference 7602",
+  "doi": "",
+  "url": "",
+  "summary": "This SPIE-PW paper by Truong and Handel examines quantum 1/f noise theory and experiment in Quantum Well Infrared Photodetectors (QWIPs). The research combines theoretical predictions of quantum 1/f noise in intersubband photodetectors with experimental measurements, validating quantum noise models and demonstrating how fundamental 1/f noise limits detection sensitivity in QWIP focal plane arrays used for thermal imaging, analyzing the dependence of noise on quantum well design, doping, and operating temperature.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/278/ICNF13QWIPS5'13LONG.docx"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "279",
+  "folder": "279",
+  "title": "1/f Noise: A Window to HFET Stability",
+  "year": 2010,
+  "authors": [
+   "P.H. Handel",
+   "T. Sherif",
+   "C. Kayis",
+   "J. Leach",
+   "C. Zhu",
+   "H. Morkoç"
+  ],
+  "venue": "SPIE-PW'10",
+  "doi": "10.1117/12.842948",
+  "url": "",
+  "summary": "This SPIE-PW paper by Handel, Sherif, Kayis, Leach, Zhu, and Morkoç demonstrates that 1/f noise serves as a window to HFET stability. The research shows that low-frequency noise measurements provide diagnostic information about defect states, trap dynamics, and degradation processes in heterostructure field-effect transistors, establishing correlations between noise parameters and device reliability, enabling predictive testing and quality control for ensuring long-term stable operation of GaN and other compound semiconductor transistors.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/279/SPIEHandelHM1'21'10Word97FFFNoTrackg.pdf"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "280",
+  "folder": "280",
+  "title": "HFET Stability Criterion",
+  "year": 2010,
+  "authors": [
+   "P. H. Handel",
+   "Taher Sherif",
+   "Cemil Kayis",
+   "Jacob Leach",
+   "Hadis Morkoç"
+  ],
+  "venue": "[WoReHan0260] oral presentation at the 34th Workshop on Compound Semiconductor Devices and Integrated Circuits held in Europe, in WOCSDICE 2010 Proceedings, D. Pavlidis, O. Yilmazoglu and J.-P. Biethan Editors, ISBN 978-3-00-030838-3, pp. 149-150.",
+  "doi": "",
+  "url": "",
+  "summary": "This WOCSDICE 2010 paper by Handel, Sherif, Kayis, Leach, and Morkoç presents an HFET stability criterion. The research develops quantitative criteria based on 1/f noise measurements for assessing and predicting heterostructure field-effect transistor stability and reliability, showing that specific noise parameter thresholds correlate with stable versus degrading device behavior, providing manufacturers and users with practical diagnostic tools for screening devices and ensuring reliable performance in critical RF and power electronics applications.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/280/WOCSDICE'10HMStabilHfetFF.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "281",
+  "folder": "281",
+  "title": "Quantum 1/f Noise In FET-Based Biochemical Sensors",
+  "year": 2010,
+  "authors": [
+   "P.H. Handel",
+   "A.M. Truong",
+   "K. Nasiri Avanaki",
+   "T. Sherif",
+   "H. Morkoç"
+  ],
+  "venue": "WOCSDICE 2010",
+  "doi": "",
+  "url": "",
+  "summary": "This WOCSDICE 2010 paper by Handel, Truong, Nasiri Avanaki, Sherif, and Morkoç examines quantum 1/f noise in FET-based biochemical sensors. The research analyzes fundamental quantum noise limitations in field-effect transistor sensors for detecting biomolecules, investigating how device geometry, surface functionalization, and operating conditions affect noise performance and detection limits, providing design guidelines for optimizing sensitivity in label-free electronic biosensors for medical diagnostics, drug discovery, and environmental monitoring applications.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/281/Wocsdice'10FETBiodetectorPaperF.doc"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "282",
+  "folder": "282",
+  "title": "Fundamental Noise in Resonant ZnO Sensors",
+  "year": 2010,
+  "authors": [
+   "J. Sikula",
+   "P.H. Handel",
+   "A.M. Truong"
+  ],
+  "venue": "WOCSDICE 2010",
+  "doi": "",
+  "url": "",
+  "summary": "This WOCSDICE 2010 paper by Sikula, Handel, and Truong examines fundamental noise in resonant ZnO sensors. The research investigates quantum 1/f noise and other fundamental noise sources in zinc oxide based resonant sensors including bulk acoustic wave resonators, surface acoustic wave devices, and nanowire resonators used for mass detection and chemical sensing, analyzing how material properties, crystal quality, and piezoelectric coupling affect noise performance and ultimate detection sensitivity for biosensing and gas detection applications.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/282/WOCSDICE'10SikulaZnOPaperFin.doc"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "283",
+  "folder": "283",
+  "title": "Low Frequency Noise Theory For Metal-Semiconductor Diodes",
+  "year": 2010,
+  "authors": [
+   "P. H. Handel"
+  ],
+  "venue": "[ExReHan0141] oral presentation at the 10th Expert Evaluation & Control of Compound Semiconductor Materials & Technologies, in Exmatec 2010 Proceedings, D. Pavlidis, O. Yilmazoglu and J.-P. Biethan Editors, ISBN 978-3-00-030837-6, pp. 105-106.",
+  "doi": "",
+  "url": "",
+  "summary": "This EXMATEC 2010 paper by Handel presents low frequency noise theory for metal-semiconductor diodes. The research develops comprehensive theoretical framework for understanding 1/f noise in Schottky barrier diodes, analyzing contributions from interface states, barrier height fluctuations, and quantum 1/f mechanisms, providing predictions for noise behavior as functions of bias, temperature, and material parameters, with applications to improving diode design for low-noise mixers, detectors, and power rectifiers in RF and power electronics.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/283/Wocsdice'10HandelDiodePaperF.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "284",
+  "folder": "284",
+  "title": "HFET Stability and 1/f Noise",
+  "year": 2010,
+  "authors": [
+   "Hadis Morkoç",
+   "Cemil Kayis",
+   "Jacob Leach",
+   "CogyongZhu",
+   "P. H. Handel"
+  ],
+  "venue": "[ExReHan0242] oral presentation at the 10th Expert Evaluation & Control of Compound Semiconductor Materials & Technologies, in Exmatec 2010 Proceedings, D. Pavlidis, O. Yilmazoglu and J.-P. Biethan Editors, ISBN 978-3-00-030837-6, pp. 123-125.",
+  "doi": "",
+  "url": "",
+  "summary": "This EXMATEC 2010 paper by Morkoç, Kayis, Leach, Zhu, and Handel examines HFET stability and 1/f noise. The research presents comprehensive analysis of relationships between low-frequency noise characteristics and long-term reliability in heterostructure field-effect transistors, showing that noise measurements during accelerated aging tests reveal degradation mechanisms and predict failure modes, enabling development of reliability models and screening procedures for ensuring robust performance of GaN and other compound semiconductor transistors in demanding applications.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/284/Wocsdice'10ExperHFETStabNoiseHMFin.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "285",
+  "folder": "285_",
+  "title": "Fundamental 1/F Piezoelectric Transducer Size Fluctuations",
+  "year": 2010,
+  "authors": [
+   "P. H. Handel",
+   "Amanda M. Truong",
+   "Kobra Nasiri Avanaki"
+  ],
+  "venue": "[ExReHan0343] oral presentation at the 10th Expert Evaluation & Control of Compound Semiconductor Materials & Technologies, in Exmatec 2010 Proceedings, D. Pavlidis, O. Yilmazoglu and J.-P. Biethan Editors, ISBN 978-3-00-030837-6, pp. 207-208.",
+  "doi": "",
+  "url": "",
+  "summary": "This EXMATEC 2010 paper by Handel, Truong, and Nasiri Avanaki examines fundamental 1/f piezoelectric transducer size fluctuations. The research analyzes how quantum 1/f noise manifests as random fluctuations in the physical dimensions and resonant frequency of piezoelectric transducers and resonators, showing that these fundamental size fluctuations establish lower bounds on frequency stability in quartz oscillators, MEMS resonators, and acoustic sensors, with implications for timing applications and precision frequency control.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/285_/Wocsdice'10PiezoViewgrExmatec.ppt.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "286",
+  "folder": "286",
+  "title": "Quantum 1/f Noise Calculations for All-Epitaxial Metal-Semiconductor Diodes",
+  "year": 2010,
+  "authors": [
+   "Peter H. Handel"
+  ],
+  "venue": "presentation at the 2010 International Symposium for Spectral Sensing Research (ISSSR). https://doi.org/10.1117/12.778114",
+  "doi": "10.1117/12.778114",
+  "url": "",
+  "summary": "This ISSSR 2010 paper by Handel presents quantum 1/f noise calculations for all-epitaxial metal-semiconductor diodes. The research develops detailed theoretical models and numerical calculations for predicting 1/f noise in Schottky diodes fabricated entirely by epitaxial semiconductor growth techniques, analyzing how quantum noise mechanisms differ from conventional metal-deposited diodes, with applications to optimizing low-noise millimeter-wave and terahertz mixers, detectors, and frequency multipliers for spectroscopic sensing and imaging.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/286/ISSSR'10Diode-EpitaxialPaperFF1.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "287",
+  "folder": "287",
+  "title": "1/f Noise Inside a Faraday Cage",
+  "year": 2010,
+  "authors": [
+   "Peter H. Handel",
+   "Thomas F. George"
+  ],
+  "venue": "presentation at the 2010 International Symposium for Spectral Sensing Research (ISSSR). https://doi.org/10.1063/1.3140513",
+  "doi": "10.1063/1.3140513",
+  "url": "",
+  "summary": "This ISSSR 2010 paper by Handel and George examines 1/f noise inside a Faraday cage. The research investigates whether electromagnetic shielding affects fundamental quantum 1/f noise, demonstrating that while Faraday cages effectively block external electromagnetic interference, they cannot eliminate intrinsic quantum 1/f noise originating from fundamental quantum mechanical processes, clarifying important distinctions between environmental technical noise and irreducible quantum noise for designing ultra-low-noise measurement systems and understanding fundamental noise limits.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/287/ISSSR'10FaradayHandelPaperF1.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "288",
+  "folder": "288",
+  "title": "Quantum 1/f Noise in FET-Based Biochemical Sensors",
+  "year": 2010,
+  "authors": [
+   "Peter H. Handel",
+   "Bernd Henning"
+  ],
+  "venue": "Oral presentation at the 2010 International Symposium for Spectral Sensing Research (ISSSR).",
+  "doi": "",
+  "url": "",
+  "summary": "This ISSSR 2010 paper by Handel, Henning, Truong, and Nasiri Avanaki examines quantum 1/f noise in FET-based biochemical sensors. The research analyzes fundamental noise limitations in field-effect transistor biosensors, investigating how quantum 1/f noise, thermal noise, and shot noise establish detection limits for biomolecular sensing, providing theoretical framework and design strategies for optimizing sensitivity in electronic biosensors for protein detection, DNA sequencing, and real-time molecular diagnostics applications.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/288/ISSSR'10FET-BiodetectorPaperaFF1.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "289",
+  "folder": "289",
+  "title": "Quantum 1/f Piezoelectric Transducer Size Fluctuations",
+  "year": 2010,
+  "authors": [
+   "Peter H. Handel",
+   "Amanda M. Truong",
+   "Kobra Nasiri Avanaki"
+  ],
+  "venue": "presentation at the 2010 International Symposium for Spectral Sensing Research (ISSSR).",
+  "doi": "",
+  "url": "",
+  "summary": "This ISSSR 2010 paper by Handel, Truong, and Nasiri Avanaki examines quantum 1/f piezoelectric transducer size fluctuations. The research investigates fundamental quantum mechanical fluctuations in the physical dimensions and vibrational modes of piezoelectric resonators, showing that these size fluctuations produce 1/f frequency noise that limits stability in quartz crystal oscillators, MEMS timing devices, and resonant sensors, providing insights for designing ultra-stable frequency references and precision sensors.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/289/ISSSR'10STMPiezoPaperHandelF1.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "290",
+  "folder": "290",
+  "title": "Quantum 1/f Noise Theory and Experiment In Qwips",
+  "year": 2010,
+  "authors": [
+   "Amanda M. Truong",
+   "Peter H. Handel"
+  ],
+  "venue": "presentation at the 2010 International Symposium for Spectral Sensing Research (ISSSR).",
+  "doi": "",
+  "url": "",
+  "summary": "This ISSSR 2010 paper by Truong and Handel examines quantum 1/f noise theory and experiment in Quantum Well Infrared Photodetectors (QWIPs). The research presents comprehensive comparison between theoretical predictions and experimental measurements of 1/f noise in intersubband photodetectors, validating quantum noise models and analyzing how quantum well design parameters, doping concentration, and temperature affect noise characteristics and detection sensitivity in QWIP focal plane arrays for thermal imaging applications.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/290/ICNF13QWIPS5'13LONG.docx"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "291",
+  "folder": "291",
+  "title": "Low-frequency Noise Measurements of AlGaN/GaN MOS HFETs with HfAlO Gate Dielectric",
+  "year": 2010,
+  "authors": [
+   "C. Kayis",
+   "J.H. Leach",
+   "C.Y Zhu",
+   "M. Wu",
+   "X. Li",
+   "Ü. Özgür",
+   "H. Morkoç",
+   "X. Yang",
+   "V. Misra",
+   "P.H Handel"
+  ],
+  "venue": "IEEE Electron Device Letters Vol. 31, 1041-1043 (2010)",
+  "doi": "10.1109/LED.2010.2055823",
+  "url": "",
+  "summary": "This IEEE Electron Device Letters paper by Kayis, Leach, Zhu, Wu, Li, Özgür, Morkoç, Yang, Misra, and Handel examines low-frequency noise measurements of AlGaN/GaN MOS HFETs with HfAlO gate dielectric. The research investigates how hafnium aluminum oxide high-k dielectric affects 1/f noise in metal-oxide-semiconductor heterostructure field-effect transistors, comparing noise performance with conventional Schottky gate devices and analyzing the role of interface traps and dielectric quality in determining noise characteristics relevant to low-noise amplifier applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/291/Low_Frequency_Noise_Measurements_of_AlGa.pdf"
+   }
+  ],
+  "topics": [
+   "gan-devices"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "292",
+  "folder": "292",
+  "title": "New factors affecting HFET stability, 1/f noise and reliability",
+  "year": 2011,
+  "authors": [
+   "P.H. Handel",
+   "H. Morkoç"
+  ],
+  "venue": "Proc. SPIE Paper 7939-30, SPIE-PW'11 San Francisco, 1/25/2011. https://doi.org/10.1117/12.876251",
+  "doi": "10.1117/12.876251",
+  "url": "",
+  "summary": "This SPIE-PW paper by Handel and Morkoç examines new factors affecting HFET stability, 1/f noise and reliability. The research identifies previously unrecognized physical mechanisms that influence long-term stability and noise performance in heterostructure field-effect transistors, including piezoelectric effects, hot carrier degradation, and trap generation dynamics, providing comprehensive framework for understanding reliability physics and developing improved device designs and screening procedures for ensuring stable operation in RF power amplifiers and switches.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/292/SPIE'11HFETReliabFinalGalleyProofs.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "293",
+  "folder": "293",
+  "title": "1/f Noise in Schottky diodes",
+  "year": 2011,
+  "authors": [
+   "P.H. Handel",
+   "H. Morkoç"
+  ],
+  "venue": "Proc. SPIE Paper 7939-64, SPIE-PW'11 San Francisco, 1/25/2011. https://doi.org/10.1117/12.876254",
+  "doi": "10.1117/12.876254",
+  "url": "",
+  "summary": "This SPIE-PW paper by Handel and Morkoç examines 1/f noise in Schottky diodes. The research analyzes low-frequency noise mechanisms in metal-semiconductor Schottky barrier diodes, investigating contributions from barrier height fluctuations, interface states, and quantum 1/f effects, providing theoretical models and experimental correlations for predicting noise performance as functions of metal choice, semiconductor material, interface preparation, and operating conditions, with applications to low-noise mixer and detector design.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/293/SPIE'11DiodeGaN2'11PaperFFF.doc"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "294",
+  "folder": "294",
+  "title": "Noise in Quartz Crystal Microbalance",
+  "year": 2011,
+  "authors": [
+   "P. Sedlak",
+   "J. Sikula",
+   "J. Majzner",
+   "M. Vrnata",
+   "P. Fitl",
+   "D. Kopecky",
+   "F. Vyslouzil",
+   "P.H. Handel"
+  ],
+  "venue": "ICNF2011, Toronto",
+  "doi": "",
+  "url": "",
+  "summary": "This ICNF 2011 paper by Sedlak, Sikula, Majzner, Vrnata, Vyslouzil, Fitl, Kopecky, and Handel examines noise in quartz crystal microbalance sensors. The research investigates various noise sources including adsorption-desorption noise, thermal noise, and 1/f noise in quartz crystal microbalance (QCM) devices used for mass sensing applications, analyzing how surface molecular binding events produce noise and how fundamental quantum 1/f noise limits detection sensitivity for chemical sensing, biosensing, and thin film deposition monitoring.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/294/SikulaPHHSedlak5'18ICNF'11ver2Paper.doc"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "294a",
+  "folder": "294a",
+  "title": "Noise in Quartz Crystal Microbalance",
+  "year": 2012,
+  "authors": [
+   "P. Sedlak",
+   "J. Sikula",
+   "J. Majzner",
+   "M. Vrnata",
+   "P. Fitl",
+   "D. Kopecky",
+   "F. Vyslouzil",
+   "P. H. Handel"
+  ],
+  "venue": "Sensors and Actuators B Chemical 01/2012; 166-167:264-268. ( 3.54 Impact Factor ) DOI: 10.1016/j.snb.2012.02.058 - https://doi.org/10.1016/j.snb.2012.02.058",
+  "doi": "10.1016/j.snb.2012.02.058",
+  "url": "",
+  "summary": "This follow-up paper by Sedlak, Sikula, Majzner, Vrnata, Fitl, Kopecky, Vyslouzil, and Handel, published in Sensors and Actuators B Chemical, examines adsorption-desorption noise in QCM gas sensors. The research focuses specifically on noise generated by random molecular binding and unbinding events at the quartz crystal microbalance surface during gas detection, analyzing how these stochastic adsorption-desorption processes produce low-frequency noise that limits detection sensitivity and analyzing strategies for minimizing this noise through surface chemistry optimization and signal processing.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/294a/SikulaSedlakAdsorptSensor&Actuator2'12.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "295",
+  "folder": "295",
+  "title": "-Dirac effect with lasers and non-resonant interaction for quantum modulation of electron beams (Schwarz-Hora effect)",
+  "year": 2013,
+  "authors": [
+   "H. Hora",
+   "P.H. Handel"
+  ],
+  "venue": "Appl. Physics Lett. 102, 141119 (2013).",
+  "doi": "",
+  "url": "",
+  "summary": "This Applied Physics Letters paper by Hora and Handel examines the α-Dirac effect with lasers and non-resonant interaction for quantum modulation of electron beams (Schwarz-Hora effect). The research investigates quantum mechanical effects when high-intensity laser fields interact with electron beams in non-resonant conditions, producing modulation of electron energies and trajectories through relativistic quantum effects, with applications to advanced electron microscopy, particle acceleration, and fundamental tests of quantum electrodynamics.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/295/HoraHandelAPLFEB18ResubmissionF.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "296",
+  "folder": "296",
+  "title": "Decoherence and Conventional Quantum 1/f Noise",
+  "year": 2013,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "ICNF 2013, Montpellier, France",
+  "doi": "10.1109/ICNF.2013.6578914",
+  "url": "",
+  "summary": "This ICNF 2013 paper by Handel examines decoherence and conventional quantum 1/f noise. The research investigates the role of quantum decoherence processes in generating conventional (non-coherent) quantum 1/f noise, showing that loss of quantum phase coherence through environmental interactions and measurement-induced collapse produces the characteristic 1/f spectrum observed in physical systems, providing a fundamental link between quantum measurement theory, open quantum systems, and the ubiquitous 1/f noise phenomenon.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/296/ICNF13DecoherencePaperFinF.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "297",
+  "folder": "297",
+  "title": "Dependence of 1/f Noise on the Distance between Wires: Quantum 1/f Proximity Effect",
+  "year": 2013,
+  "authors": [
+   "P.H. Handel",
+   "K. Nasiri Avanaki"
+  ],
+  "venue": "ICNF 2013, Montpellier",
+  "doi": "10.1109/ICNF.2013.6578921",
+  "url": "",
+  "summary": "This ICNF 2013 paper by Handel and Nasiri Avanaki examines dependence of 1/f noise on the distance between wires, demonstrating the quantum 1/f proximity effect. The research shows that quantum 1/f noise in parallel conductors depends on their separation distance through electromagnetic coupling and quantum entanglement effects, with practical implications for integrated circuit design, crosstalk analysis, and understanding fundamental noise limits in nanoscale interconnects where quantum proximity effects become significant.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/297/ICNF13ProximityPaper5'26'13A4.doc"
+   }
+  ],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "298",
+  "folder": "298",
+  "title": "Quantum 1/f Noise in Spintronics and the Future of Downscaling",
+  "year": 2013,
+  "authors": [
+   "P.H. Handel",
+   "A.G. Tournier"
+  ],
+  "venue": "ICNF 2013, Montpellier",
+  "doi": "10.1109/ICNF.2013.6578975",
+  "url": "",
+  "summary": "This ICNF 2013 paper by Handel and Tournier examines quantum 1/f noise in spintronics and the future of downscaling. The research analyzes how quantum 1/f noise affects spin-based electronic devices as they scale to nanometer dimensions, investigating noise in spin valves, magnetic tunnel junctions, and spin transistors, and predicting fundamental limits on device miniaturization imposed by quantum noise, with implications for the viability of spintronic memory, logic, and sensing technologies at the ultimate scaling limits.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/298/ICNF13Spintronic5'13Paper.docx"
+   }
+  ],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "299",
+  "folder": "299",
+  "title": "Quantum 1/f Noise Theory and Experiment in QWIPs",
+  "year": 2013,
+  "authors": [
+   "P.H. Handel",
+   "A.M. Truong"
+  ],
+  "venue": "ICNF 2013, Montpellier",
+  "doi": "10.1109/ICNF.2013.6579011",
+  "url": "",
+  "summary": "This ICNF 2013 paper by Handel and Truong presents quantum 1/f noise theory and experiment in Quantum Well Infrared Photodetectors (QWIPs). The research provides comprehensive comparison between theoretical quantum noise predictions and experimental measurements in intersubband photodetectors, validating quantum 1/f noise models and demonstrating how device parameters including quantum well width, barrier height, and doping concentration affect noise characteristics and detection sensitivity in QWIP focal plane arrays for thermal imaging.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/299/NUSOD14QwipsViewgr8'28'14.pdf"
+   }
+  ],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "300",
+  "folder": "300",
+  "title": "Quantum 1/f Noise and Phase Noise in Ferroelectrics, Piezoelectrics, MEMS Resonators, Sensors, and Piezoresponse Force Microscopy",
+  "year": 2014,
+  "authors": [
+   "P.H. Handel",
+   "H. Hora",
+   "A.M. Truong",
+   "P. Fraundorf",
+   "A.G. Tournier",
+   "T.F. George"
+  ],
+  "venue": "2014 Joint IEEE ISAF-IWATMD-PFM Conference",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, Hora, Truong, Fraundorf, Tournier, and George examines quantum 1/f noise and phase noise in ferroelectrics, piezoelectrics, MEMS resonators, sensors, and piezoresponse force microscopy, presented at the 2014 Joint IEEE ISAF-IWATMD-PFM Conference. The comprehensive work analyzes fundamental quantum noise across diverse piezoelectric and ferroelectric applications, providing unified theoretical framework for understanding noise in acoustic devices, electromechanical sensors, and nanoscale piezoelectric characterization, with implications for optimizing performance in timing, sensing, and materials characterization applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/300/IWATPaper.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "301",
+  "folder": "301",
+  "title": "Quantum Theory of 1/f Noise in Quantum Well Photodetectors",
+  "year": 2014,
+  "authors": [
+   "P.H. Handel",
+   "A.M. Truong"
+  ],
+  "venue": "NUSOD Conference (2014)",
+  "doi": "",
+  "url": "",
+  "summary": "This NUSOD 2014 paper by Handel and Truong presents quantum theory of 1/f noise in quantum well photodetectors. The research develops detailed quantum mechanical theory for predicting low-frequency noise in intersubband photodetectors based on quantum well structures, analyzing contributions from carrier capture, emission, and transport processes, providing design guidelines for minimizing noise and optimizing sensitivity in QWIP devices for infrared imaging, spectroscopy, and optical communications applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/301/NUSOD14QwipsViewgr8'28'14.pdf"
+   }
+  ],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "305",
+  "folder": "305",
+  "title": "Physical 1/f Noise and Phase Noise in Piezoelectrics, MEMS Resonators and Sensors",
+  "year": 2017,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "ICNF 2017, Vilnius",
+  "doi": "",
+  "url": "",
+  "summary": "This ICNF 2017 paper by Handel examines physical 1/f noise and phase noise in piezoelectrics, MEMS resonators and sensors. The research provides comprehensive analysis of fundamental noise sources in piezoelectric devices and microelectromechanical systems used for frequency control and sensing, investigating quantum 1/f noise, thermomechanical noise, and material loss contributions, offering design strategies for minimizing phase noise in MEMS oscillators and improving sensitivity in resonant mass sensors for chemical and biological detection.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/305/ICNF'17PiezoelPaper1'30_17.pdf"
+   }
+  ],
+  "topics": [
+   "sensors"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "306",
+  "folder": "306",
+  "title": "Quantum Theory of 1/f Frequency Fluctuations: Macroscopic Quantum Interference Present Since 1925",
+  "year": 2017,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "IEEE EFTF/IFC 2017",
+  "doi": "10.1109/FCS.2017.8088861",
+  "url": "",
+  "summary": "This IEEE EFTF/IFC 2017 paper by Handel discusses quantum theory of 1/f frequency fluctuations, demonstrating macroscopic quantum interference present in fundamental 1/f noise measured since 1925. The research presents historical and theoretical analysis showing that quantum mechanical interference effects manifest in 1/f frequency fluctuations observed in early precision oscillator measurements, establishing that quantum 1/f noise has been unknowingly measured for nearly a century and represents a fundamental quantum phenomenon with macroscopic consequences.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/306/EFTFIFCSFinPaperHandelQ1fThFreqFluctwordUS.doc"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise",
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "307",
+  "folder": "307",
+  "title": "Quantum Theory of 1/f Frequency Fluctuations Part 1: De-Coherence as the Cause of Fundamental 1/f Noise",
+  "year": 2018,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Symposium on Single Photon Quantum Technologies, Berlin (2018)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, presented at the International Symposium on Single Photon based Quantum Technologies in Berlin, examines quantum theory of 1/f frequency fluctuations Part 1, focusing on de-coherence as the cause of fundamental 1/f noise. The research establishes that quantum decoherence processes resulting from environmental interactions and measurement-induced wavefunction collapse are the primary physical mechanism generating fundamental 1/f noise in oscillators, sensors, and quantum systems, providing rigorous theoretical foundation connecting decoherence theory with ubiquitous 1/f noise observations.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/307/Berlin6'18QuantumSymposPoster1.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "308",
+  "folder": "308",
+  "title": "Quantum 1/f Optimization of Resonant & Nonresonant Sensors - QWIP Example",
+  "year": 2018,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "Symposium on Single Photon Quantum Technologies, Berlin (2018)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel, presented at the International Symposium on Single Photon based Quantum Technologies in Berlin, discusses quantum 1/f optimization of resonant and nonresonant sensors using quantum well infrared detectors as an example. The research demonstrates design principles for minimizing quantum 1/f noise in both resonant frequency-shift sensors and nonresonant amplitude-sensing photodetectors, showing how quantum well parameters, doping profiles, and operating conditions can be optimized to approach fundamental quantum noise limits in high-sensitivity detection applications.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/308/Berlin6'18QWIPSOptSensPosterF.pdf"
+   }
+  ],
+  "topics": [
+   "nanotechnology"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "309",
+  "folder": "309",
+  "title": "Quantum Theory of 1/f Frequency Fluctuations Part 2: Optimization of Quartz, Electronics, MEMS, Clocks",
+  "year": 2018,
+  "authors": [
+   "K.E. Splett",
+   "P.H. Handel"
+  ],
+  "venue": "Symposium on Single Photon Quantum Technologies, Berlin (2018)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Splett and Handel, presented at the International Symposium on Single Photon based Quantum Technologies in Berlin, examines quantum theory of 1/f frequency fluctuations Part 2, focusing on quantum 1/f optimization of quartz resonators, electronics, MEMS, clocks, piezotransducers, and resonant sensors. The comprehensive work provides practical design strategies for minimizing quantum 1/f frequency noise across diverse applications, offering specific optimization approaches for different device types to achieve ultimate frequency stability in precision timing and sensing systems.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/309/Berlin6'18QuantumSymposPoster2F.pdf"
+   }
+  ],
+  "topics": [
+   "oscillators"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "310",
+  "folder": "310",
+  "title": "The Humming and Motion of Ball Lightning I: Atmospheric Maser Spiking",
+  "year": 2018,
+  "authors": [
+   "P.H. Handel",
+   "K.E. Splett"
+  ],
+  "venue": "VI Int. Conf. \"Atmosphere, Ionosphere, Safety\" (2018)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Splett examines the humming and motion of ball lightning Part 1, focusing on atmospheric maser spiking, presented at the VI International Conference \"Atmosphere, Ionosphere, Safety\". The research analyzes acoustic emissions (humming sounds) and rapid energy fluctuations (spiking) in ball lightning as consequences of the atmospheric maser mechanism, showing that periodic maser oscillations and their modulation produce both audible sound and electromagnetic pulses consistent with eyewitness reports of ball lightning behavior.",
+  "files": [
+   {
+    "label": "DOC",
+    "path": "Papers/310/KaliningradAIS2018BL Theory&Observ.docx"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "311",
+  "folder": "311_",
+  "title": "The Humming and Motion of Ball Lightning II: Discussion and Motion",
+  "year": 2018,
+  "authors": [
+   "P.H. Handel",
+   "K.E. Splett"
+  ],
+  "venue": "VI Int. Conf. \"Atmosphere, Ionosphere, Safety\" (2018)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Splett examines the humming and motion of ball lightning Part 2, focusing on discussion and motion, presented at the VI International Conference \"Atmosphere, Ionosphere, Safety\". The research develops detailed theoretical predictions for ball lightning trajectories and acoustic signatures based on the maser-caviton model, explaining observed hovering, translational motion, and sound production through electromagnetic momentum transfer and acoustic wave generation from oscillating plasma structures.",
+  "files": [],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "312",
+  "folder": "312",
+  "title": "The Humming and Motion of Ball Lightning III: Experiments on the Maser-Soliton Theory and a New Cloud Electrification Process",
+  "year": 2018,
+  "authors": [
+   "P.H. Handel",
+   "K.E. Splett"
+  ],
+  "venue": "VI Int. Conf. \"Atmosphere, Ionosphere, Safety\" (2018)",
+  "doi": "",
+  "url": "",
+  "summary": "This paper by Handel and Splett examines the humming and motion of ball lightning Part 3, focusing on experiments on the maser-soliton theory and a new cloud electrification process, presented at the VI International Conference \"Atmosphere, Ionosphere, Safety\". The research proposes laboratory experiments to test the maser-caviton ball lightning model and connects ball lightning physics to broader atmospheric electrical phenomena, discussing how the polarization catastrophe mechanism of cloud electrification relates to conditions favorable for ball lightning formation.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/312/KaliningradAIS2018BL ExperimentsHandelFFin.pdf"
+   }
+  ],
+  "topics": [
+   "atmospheric-physics"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "313",
+  "folder": "313",
+  "title": "Coherent and Conventional Gravidynamic Quantum 1/f Effects",
+  "year": 2019,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "ICNF 2019, Neuchatel",
+  "doi": "",
+  "url": "",
+  "summary": "This ICNF 2019 paper by Handel examines coherent and conventional gravidynamic quantum 1/f effects. The research analyzes quantum 1/f noise originating from gravitational interactions, distinguishing between coherent quantum interference effects and conventional decoherence mechanisms in gravitational quantum noise, with implications for understanding fundamental noise in precision gravitational measurements, gravitational wave detectors, and tests of quantum gravity theories where quantum fluctuations of spacetime may manifest as 1/f noise.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/313/ICNF'19Coh&ConvGravidynQ1:fPaper.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "314",
+  "folder": "314",
+  "title": "Cosmic Nonstationarity of the Coherent Gravidynamic Quantum 1/f Effect",
+  "year": 2019,
+  "authors": [
+   "P.H. Handel",
+   "E.K. Splett"
+  ],
+  "venue": "Idem, pp. 216-219.",
+  "doi": "",
+  "url": "",
+  "summary": "This ICNF 2019 paper by Handel and Splett examines cosmic nonstationarity of the coherent gravidynamic quantum 1/f effect. The research investigates how expansion of the universe and cosmological evolution affect gravidynamic quantum 1/f noise, showing that coherent gravitational quantum noise exhibits time-dependent characteristics reflecting cosmological parameters, potentially providing new observational tests of cosmology and quantum gravity through analysis of long-term frequency stability measurements in precision oscillators and atomic clocks.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/314/ICNF'19CosmicNonstCoherGravidyPaper.pdf"
+   }
+  ],
+  "topics": [],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "315",
+  "folder": "315",
+  "title": "Quantum 1/f Noise as a Decoherence Phenomenon",
+  "year": 2019,
+  "authors": [
+   "P.H. Handel"
+  ],
+  "venue": "ICNF 2019, Neuchatel",
+  "doi": "",
+  "url": "",
+  "summary": "This ICNF 2019 paper by Handel presents quantum 1/f noise as a decoherence phenomenon. The research establishes rigorous theoretical connection between quantum decoherence theory and 1/f noise generation, showing that environmental interactions causing loss of quantum phase coherence necessarily produce 1/f spectral characteristics through the universal properties of quantum measurement and open quantum system dynamics, providing fundamental explanation for the ubiquity of 1/f noise across diverse physical systems.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/315/ICNF'19Decoh&Q1:fPaper.pdf"
+   }
+  ],
+  "topics": [
+   "quantum-1f-noise"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ },
+ {
+  "n": "317",
+  "folder": "317",
+  "title": "Calculation of Dark Matter as a Feature of Space–Time: Two Geometries, Derivation of Rotation Curves, Universal Dark Matter Density Formula and Tully–Fisher Relations",
+  "year": 2023,
+  "authors": [
+   "P.H. Handel",
+   "K.E. Splett"
+  ],
+  "venue": "Foundations of Physics 53, 86 (2023) · Open Access",
+  "doi": "10.1007/s10701-023-00705-x",
+  "url": "https://link.springer.com/article/10.1007/s10701-023-00705-x",
+  "summary": "Derives the first analytical formula for the density of dark matter at all length scales, starting from Einstein’s equations and their Newtonian approximation. Part I defines dark matter as the energy of the coherent gravitational field of the universe, the extra mass-equivalent needed to explain the observed gravitational field, and shows this field is largely its own source. Part II describes how this dark matter, created at the scale of the universe, is drawn into galaxies and clusters in proportion to their own gravitational field g, through the universal formula &rho;<sub>D</sub> = &lambda;gg&prime;², where g&prime; is the field of the universe and &lambda; is a universal constant fixed by the Tully–Fisher relations. The result reproduces galactic rotation curves and the baryonic Tully–Fisher relation in agreement with observations. The paper opens with an electromagnetic analogy to keep the argument accessible.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/317/s10701-023-00705-x.pdf"
+   }
+  ],
+  "topics": [
+   "astrophysics-cosmology"
+  ],
+  "highlight": true,
+  "archive": true,
+  "hidden": false,
+  "url_label": "Springer"
+ },
+ {
+  "n": "400",
+  "folder": "400",
+  "title": "Derivation of Dark Matter, Dark Energy and the Cosmological Constant as Features of Space-Time",
+  "year": 2024,
+  "authors": [
+   "P.H. Handel",
+   "K.E. Splett"
+  ],
+  "venue": "Manuscript, November 2024, with Supplement 1: The Nature of Dark Energy",
+  "doi": "",
+  "url": "",
+  "summary": "Proposes a complete solution of the dark matter and dark energy problems from general relativity alone. Dark matter is identified as the energy of the coherent gravitational field of the observable universe. By anticipating the solution of Einstein’s equations for the observable universe, the paper derives simple universal formulas for dark matter at all scales, the dark energy density and the cosmological constant. Its “DM key”, ρ<sub>D</sub> = Qg with Q = 1.39·10⁻¹⁶ g s²/cm⁴, gives the dark matter accreted per unit of local Newtonian gravitational field. From it the paper derives galactic rotation curves, extended halos, the Tully–Fisher relations and a generalized MOND, and obtains Λ = 1.08·10⁻⁵⁶ cm⁻² and ρ<sub>Λ</sub> = 5.8·10⁻³⁰ g/cm³, within 3% of observation. Supplement 1 discusses the nature of dark energy and dark matter.",
+  "files": [
+   {
+    "label": "PDF",
+    "path": "Papers/400/Handel-Splett-2024-DM-DE-CosmologicalConstant.pdf"
+   },
+   {
+    "label": "Supplement",
+    "path": "Papers/400/DM#2NatPhys7'8'24Supplement.pdf"
+   }
+  ],
+  "topics": [
+   "astrophysics-cosmology"
+  ],
+  "highlight": false,
+  "archive": true,
+  "hidden": false,
+  "url_label": ""
+ }
+]

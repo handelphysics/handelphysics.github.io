@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{PAGETITLE}} - P.H. Handel Research Archive</title>
+<meta name="description" content="{{META}}">
+<link rel="canonical" href="https://handelphysics.com/{{SLUG}}.html">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>{{TITLE}}</h1>
+            <p class="subtitle">{{SUBTITLE}}</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-content">
+            <div class="logo">Research Archive</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#focus-areas">All Focus Areas</a>
+                <form class="nav-search" action="search.html" role="search"><input type="search" name="q" placeholder="Search papers…" aria-label="Search papers"></form>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <a href="index.html" class="back-link">← Back to Focus Areas</a>
+
+        <section class="focus-header">
+            <h2>{{HEADING}}</h2>
+            <div class="focus-description">
+{{DESCRIPTION}}
+            </div>
+        </section>
+
+        <section class="papers-list">
+            <h3>{{LISTHEAD}}</h3>
+{{ITEMS}}
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 P.H. Handel Research Archive | University of Missouri - St. Louis</p>
+    </footer>
+{{SCRIPTS}}
+</body>
+</html>
