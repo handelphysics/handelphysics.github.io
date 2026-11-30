@@ -68,7 +68,10 @@ details summary{cursor:pointer;color:var(--muted);margin-top:14px}
 'use strict';
 var OWNER = 'handelphysics', REPO = 'handelphysics.github.io';
 /* ?branch=NAME edits a test branch instead of the live site (branches other than main are never published) */
-var BRANCH = (new URLSearchParams(location.search).get('branch') || 'main').replace(/[^\w.\-\/]/g, '');
+/* Test mode sticks in this browser once opened with ?branch=NAME; ?branch=main switches back to the live site. */
+var qb = new URLSearchParams(location.search).get('branch');
+if (qb) { try { if (qb === 'main') localStorage.removeItem('hp-editor-branch'); else localStorage.setItem('hp-editor-branch', qb); } catch (e) {} }
+var BRANCH = (qb || (function () { try { return localStorage.getItem('hp-editor-branch'); } catch (e) { return null; } })() || 'main').replace(/[^\w.\-\/]/g, '');
 var API = 'https://api.github.com/repos/' + OWNER + '/' + REPO;
 var TOKEN_KEY = 'hp-editor-token';
 var PAPERS = 'data/papers.json', SITE = 'data/site.json';
@@ -559,6 +562,11 @@ function boot() {
   }).catch(function (e) {
     if (e.message === 'AUTH') return needLink('Your editing access has expired or was turned off.');
     $app.innerHTML = '';
+    if (e.status === 404) {
+      $app.appendChild(el('div', { class: 'card center' }, [el('h2', { text: 'The website data was not found on "' + BRANCH + '".' }),
+        el('p', { class: 'muted', text: BRANCH === 'main' ? 'The new editor has not been switched on for the live website yet. To try it, add ?branch=editor to the address.' : 'Check that the branch name is right, and that the access token includes this repository.' })]));
+      return;
+    }
     $app.appendChild(el('div', { class: 'card center' }, [el('h2', { text: 'Could not connect to GitHub.' }), el('p', { class: 'muted', text: 'Please check the internet connection and reload the page. (' + e.message + ')' })]));
   });
 }
